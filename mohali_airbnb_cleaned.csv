@@ -1,0 +1,601 @@
+id,name,host_id,host_name,zone,locality,latitude,longitude,room_type,price,price_bucket,minimum_nights,number_of_reviews,reviews_per_month,last_review,value_score,calculated_host_listings_count,is_power_host,availability_365,occupancy_pct
+1000,Modern 1BHK near VIP Road,62568,Jasleen,Zirakpur & VIP Road,VIP Road,30.65736,76.80287,Entire home/apt,3500,"Premium (₹3,000-5,999)",2,0,0.0,No reviews yet,0.0,2,No,6,98.4
+1001,"Premium apartment, Phase 9",19696,Navdeep,Mohali Phases,Phase 9,30.69459,76.73824,Entire home/apt,1700,"Mid (₹1,500-2,999)",5,136,7.92,2025-12-19,80.0,3,Yes,44,87.9
+1002,Fully furnished studio in Phase 7,76294,Sandeep,Mohali Phases,Phase 7,30.7134,76.72202,Entire home/apt,2700,"Mid (₹1,500-2,999)",2,64,1.86,2025-07-12,23.7,4,Yes,217,40.5
+1003,Quiet independent floor,69548,Jasleen,Kharar & Sunny Enclave,Landran,30.69098,76.67224,Entire home/apt,2400,"Mid (₹1,500-2,999)",7,0,0.0,No reviews yet,0.0,1,No,319,12.6
+1004,Fully furnished studio in Phase 7,81610,Pooja,Mohali Phases,Phase 7,30.71487,76.72419,Entire home/apt,2100,"Mid (₹1,500-2,999)",2,73,1.54,2026-09-04,34.76,2,Yes,12,96.7
+1005,Quiet independent floor,10892,Manpreet,Mohali Phases,Phase 8,30.70587,76.71325,Entire home/apt,2600,"Mid (₹1,500-2,999)",2,32,0.75,2026-10-02,12.31,1,No,171,53.2
+1006,Comfy room with attached bath,17599,Rajveer,Mohali Sectors,Sector 82 (JLPL),30.65699,76.71842,Private room,1750,"Mid (₹1,500-2,999)",30,132,8.37,2025-10-26,75.43,2,Yes,184,49.6
+1007,Spacious 3BHK family stay,84485,Karan,Zirakpur & VIP Road,Zirakpur,30.65522,76.82071,Entire home/apt,4800,"Premium (₹3,000-5,999)",2,66,2.81,2026-11-06,13.75,6,Yes,149,59.2
+1008,Peaceful room near Phase 8,66724,Ritu,Mohali Phases,Phase 8,30.70727,76.71397,Private room,1350,"Budget (<₹1,500)",2,45,1.23,2026-10-25,33.33,1,No,72,80.3
+1009,Comfy room with attached bath,84485,Karan,Mohali Phases,Phase 11,30.68597,76.7269,Private room,1250,"Budget (<₹1,500)",1,15,1.1,2026-07-02,12.0,6,Yes,238,34.8
+1010,Modern 1BHK near Sunny Enclave,79105,Karan,Kharar & Sunny Enclave,Sunny Enclave,30.73299,76.65718,Entire home/apt,1150,"Budget (<₹1,500)",3,37,1.61,2026-07-30,32.17,2,Yes,271,25.8
+1011,Cozy 2BHK with balcony,54348,Jasleen,Zirakpur & VIP Road,Dhakoli,30.61656,76.83041,Entire home/apt,1950,"Mid (₹1,500-2,999)",1,118,4.65,2026-07-15,60.51,4,Yes,282,22.7
+1012,Cozy 2BHK with balcony,69571,Arjun,Mohali Sectors,Sector 71,30.69251,76.70395,Entire home/apt,2150,"Mid (₹1,500-2,999)",2,21,0.78,2026-10-18,9.77,2,No,49,86.6
+1013,Peaceful room near Phase 7,92440,Aman,Mohali Phases,Phase 7,30.71866,76.73159,Private room,1000,"Budget (<₹1,500)",1,9,0.19,2026-02-27,9.0,2,No,59,83.8
+1014,Comfy room with attached bath,42997,Ishaan,Mohali Phases,Phase 3B2,30.71546,76.71985,Private room,950,"Budget (<₹1,500)",1,0,0.0,No reviews yet,0.0,4,No,117,67.9
+1015,Peaceful room near Phase 8,11990,Pooja,Mohali Phases,Phase 8,30.70651,76.71325,Private room,2350,"Mid (₹1,500-2,999)",1,78,2.7,2025-09-26,33.19,4,Yes,204,44.1
+1016,Fully furnished studio in Phase 7,50534,Sandeep,Mohali Phases,Phase 7,30.71386,76.71954,Entire home/apt,2350,"Mid (₹1,500-2,999)",2,88,2.51,2026-01-12,37.45,1,No,102,72.1
+1017,Cozy 2BHK with balcony,90653,Anita,Airport Road & Aerocity,Airport Road,30.66335,76.76433,Entire home/apt,4650,"Premium (₹3,000-5,999)",2,62,1.63,2025-11-25,13.33,2,Yes,26,92.9
+1018,Shared room for students,55093,Anita,Mohali Phases,Phase 7,30.71642,76.72379,Shared room,400,"Budget (<₹1,500)",7,70,1.8,2026-08-21,175.0,3,Yes,241,34.0
+1019,Spacious 3BHK family stay,12052,Manpreet,Mohali Sectors,Sector 71,30.69476,76.69708,Entire home/apt,4450,"Premium (₹3,000-5,999)",2,54,1.21,2026-06-06,12.13,4,Yes,254,30.4
+1020,"Premium apartment, Airport Road",69571,Arjun,Airport Road & Aerocity,Airport Road,30.66082,76.76592,Entire home/apt,3350,"Premium (₹3,000-5,999)",1,33,0.77,2026-10-03,9.85,2,No,47,87.1
+1021,Modern 1BHK near Sector 82 (JLPL),80232,Manpreet,Mohali Sectors,Sector 82 (JLPL),30.66014,76.72198,Entire home/apt,3100,"Premium (₹3,000-5,999)",3,69,1.49,2026-02-01,22.26,1,No,23,93.7
+1022,Shared room for students,70155,Kavita,Mohali Phases,Phase 8,30.70249,76.71789,Shared room,700,"Budget (<₹1,500)",5,0,0.0,No reviews yet,0.0,5,No,352,3.6
+1023,Quiet independent floor,87094,Sandeep,Kharar & Sunny Enclave,Kharar,30.74385,76.64817,Entire home/apt,2600,"Mid (₹1,500-2,999)",2,110,5.29,2025-09-19,42.31,4,Yes,308,15.6
+1024,Backpacker bed near IT City,44198,Tanvi,Airport Road & Aerocity,IT City,30.65778,76.74939,Shared room,450,"Budget (<₹1,500)",2,222,9.9,2026-06-19,493.33,1,No,104,71.5
+1025,Peaceful room near Sunny Enclave,84940,Aman,Kharar & Sunny Enclave,Sunny Enclave,30.73871,76.66582,Private room,1650,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,1,No,49,86.6
+1026,Fully furnished studio in Phase 7,94487,Rohit,Mohali Phases,Phase 7,30.71165,76.73074,Entire home/apt,2600,"Mid (₹1,500-2,999)",5,7,0.2,2026-09-21,2.69,3,No,25,93.2
+1027,Modern 1BHK near Phase 7,90826,Neha,Mohali Phases,Phase 7,30.71403,76.72818,Entire home/apt,3250,"Premium (₹3,000-5,999)",3,45,1.65,2026-03-11,13.85,3,Yes,291,20.3
+1028,Dorm bed in VIP Road,80818,Tanvi,Zirakpur & VIP Road,VIP Road,30.65808,76.80561,Shared room,900,"Budget (<₹1,500)",2,104,7.51,2026-10-01,115.56,4,Yes,288,21.1
+1029,Peaceful room near Sector 67,99312,Manpreet,Mohali Sectors,Sector 67,30.68153,76.73855,Private room,1150,"Budget (<₹1,500)",30,143,8.32,2026-02-07,124.35,2,Yes,112,69.3
+1030,Modern 1BHK near Phase 11,54555,Kavita,Mohali Phases,Phase 11,30.68902,76.71561,Entire home/apt,2800,"Mid (₹1,500-2,999)",2,48,2.66,2026-11-17,17.14,4,Yes,301,17.5
+1031,Cozy 2BHK with balcony,56189,Vikram,Mohali Sectors,Sector 71,30.68572,76.69199,Entire home/apt,2100,"Mid (₹1,500-2,999)",2,136,3.49,2025-11-27,64.76,5,Yes,228,37.5
+1032,"Budget private room, AC",70282,Harpreet,Airport Road & Aerocity,Airport Road,30.66544,76.77001,Private room,2150,"Mid (₹1,500-2,999)",30,95,3.37,2026-10-06,44.19,3,Yes,357,2.2
+1033,Comfy room with attached bath,54348,Jasleen,Zirakpur & VIP Road,VIP Road,30.65435,76.80855,Private room,850,"Budget (<₹1,500)",5,45,1.08,2026-05-17,52.94,4,Yes,340,6.8
+1034,Modern 1BHK near Phase 10,59221,Simran,Mohali Phases,Phase 10,30.69372,76.73642,Entire home/apt,2550,"Mid (₹1,500-2,999)",5,10,0.32,2026-04-23,3.92,1,No,247,32.3
+1035,Modern 1BHK near VIP Road,49498,Tanvi,Zirakpur & VIP Road,VIP Road,30.659,76.81774,Entire home/apt,2800,"Mid (₹1,500-2,999)",30,83,2.85,2025-09-26,29.64,1,No,173,52.6
+1036,Cozy 2BHK with balcony,73362,Harpreet,Mohali Phases,Phase 3B2,30.70671,76.71706,Entire home/apt,2000,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,3,No,190,47.9
+1037,Modern 1BHK near Sector 79,91497,Ishaan,Mohali Sectors,Sector 79,30.68426,76.71515,Entire home/apt,2350,"Mid (₹1,500-2,999)",5,21,1.08,2026-06-11,8.94,4,Yes,36,90.1
+1038,Fully furnished studio in Aerocity,72708,Jasleen,Airport Road & Aerocity,Aerocity,30.6721,76.78991,Entire home/apt,2000,"Mid (₹1,500-2,999)",1,142,2.97,2026-04-12,71.0,2,Yes,171,53.2
+1039,Clean room for travellers,86106,Neha,Mohali Phases,Phase 5,30.72528,76.71247,Private room,1600,"Mid (₹1,500-2,999)",30,17,1.02,2026-08-25,10.62,3,Yes,37,89.9
+1040,Comfy room with attached bath,91233,Anita,Mohali Phases,Phase 7,30.71787,76.73107,Private room,1000,"Budget (<₹1,500)",2,129,4.94,2025-10-29,129.0,4,Yes,140,61.6
+1041,Comfy room with attached bath,51568,Jasleen,Mohali Sectors,Sector 67,30.68018,76.73821,Private room,1200,"Budget (<₹1,500)",7,44,1.69,2026-06-11,36.67,1,No,276,24.4
+1042,Quiet independent floor,11990,Pooja,Zirakpur & VIP Road,VIP Road,30.65609,76.8076,Entire home/apt,2100,"Mid (₹1,500-2,999)",3,102,2.25,2025-08-17,48.57,4,Yes,342,6.3
+1043,Comfy room with attached bath,25766,Neha,Mohali Sectors,Sector 82 (JLPL),30.66801,76.7253,Private room,1600,"Mid (₹1,500-2,999)",1,2,0.05,2025-11-13,1.25,6,No,98,73.2
+1044,Spacious 3BHK family stay,59190,Pooja,Zirakpur & VIP Road,VIP Road,30.64766,76.81246,Entire home/apt,2450,"Mid (₹1,500-2,999)",30,109,3.26,2025-07-27,44.49,2,Yes,184,49.6
+1045,"Budget private room, AC",72668,Jasleen,Kharar & Sunny Enclave,Kharar,30.74922,76.6433,Private room,400,"Budget (<₹1,500)",3,0,0.0,No reviews yet,0.0,1,No,25,93.2
+1046,Cozy 2BHK with balcony,52440,Aman,Mohali Sectors,Sector 70,30.69375,76.70592,Entire home/apt,5300,"Premium (₹3,000-5,999)",3,8,0.31,2026-11-06,1.51,4,No,168,54.0
+1047,Cozy 2BHK with balcony,12044,Ritu,Kharar & Sunny Enclave,Kharar,30.75524,76.64731,Entire home/apt,1100,"Budget (<₹1,500)",30,10,0.32,2026-05-18,9.09,2,No,74,79.7
+1048,Spacious 3BHK family stay,65120,Aman,Mohali Phases,Phase 3B2,30.71036,76.71798,Entire home/apt,2700,"Mid (₹1,500-2,999)",7,11,0.24,2026-10-26,4.07,2,No,162,55.6
+1049,Modern 1BHK near Phase 5,73464,Ritu,Mohali Phases,Phase 5,30.72632,76.71162,Entire home/apt,1450,"Budget (<₹1,500)",7,58,1.55,2026-02-22,40.0,2,Yes,132,63.8
+1050,Modern 1BHK near Landran,18183,Gurpreet,Kharar & Sunny Enclave,Landran,30.68634,76.66099,Entire home/apt,2400,"Mid (₹1,500-2,999)",1,72,2.53,2026-02-19,30.0,2,Yes,143,60.8
+1051,"Premium apartment, Kharar",34501,Simran,Kharar & Sunny Enclave,Kharar,30.74841,76.64527,Entire home/apt,1350,"Budget (<₹1,500)",30,15,0.77,2026-06-30,11.11,2,No,243,33.4
+1052,Shared room for students,99312,Manpreet,Mohali Phases,Phase 8,30.70456,76.71995,Shared room,1000,"Budget (<₹1,500)",3,37,1.18,2026-10-24,37.0,2,Yes,293,19.7
+1053,Clean room for travellers,48887,Rohit,Mohali Sectors,Sector 79,30.68416,76.71956,Private room,850,"Budget (<₹1,500)",7,25,0.98,2026-06-09,29.41,1,No,225,38.4
+1054,Private room in Aerocity,70155,Kavita,Airport Road & Aerocity,Aerocity,30.66346,76.78795,Private room,1350,"Budget (<₹1,500)",1,104,6.56,2026-04-15,77.04,5,Yes,185,49.3
+1055,Spacious 3BHK family stay,84485,Karan,Zirakpur & VIP Road,Zirakpur,30.6518,76.82337,Entire home/apt,900,"Budget (<₹1,500)",1,32,0.92,2026-01-18,35.56,6,No,180,50.7
+1056,"Premium apartment, Aerocity",67134,Sandeep,Airport Road & Aerocity,Aerocity,30.67714,76.78843,Entire home/apt,3350,"Premium (₹3,000-5,999)",7,42,1.21,2025-10-05,12.54,1,No,245,32.9
+1057,Shared room for students,62129,Vikram,Mohali Sectors,Sector 67,30.6815,76.73995,Shared room,500,"Budget (<₹1,500)",1,55,1.42,2026-05-28,110.0,2,Yes,41,88.8
+1058,Peaceful room near Sector 66,54163,Gurpreet,Mohali Sectors,Sector 66,30.67132,76.76311,Private room,1500,"Mid (₹1,500-2,999)",7,35,0.8,2026-09-23,23.33,3,No,64,82.5
+1059,Cozy 2BHK with balcony,58853,Anita,Mohali Sectors,Sector 70,30.70129,76.7004,Entire home/apt,1750,"Mid (₹1,500-2,999)",2,33,2.27,2026-04-21,18.86,3,Yes,39,89.3
+1060,Modern 1BHK near Aerocity,19771,Arjun,Airport Road & Aerocity,Aerocity,30.67799,76.78753,Entire home/apt,3100,"Premium (₹3,000-5,999)",2,66,1.69,2026-07-21,21.29,2,Yes,47,87.1
+1061,Spacious 3BHK family stay,31280,Aman,Zirakpur & VIP Road,Zirakpur,30.6315,76.81636,Entire home/apt,3450,"Premium (₹3,000-5,999)",30,63,1.46,2026-01-12,18.26,2,Yes,304,16.7
+1062,"Budget private room, AC",33036,Navdeep,Mohali Sectors,Sector 70,30.69146,76.70747,Private room,2050,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,3,No,180,50.7
+1063,"Budget private room, AC",49088,Jasleen,Mohali Phases,Phase 9,30.68916,76.741,Private room,1900,"Mid (₹1,500-2,999)",7,0,0.0,No reviews yet,0.0,1,No,25,93.2
+1064,Dorm bed in Phase 9,65317,Ishaan,Mohali Phases,Phase 9,30.68979,76.7402,Shared room,950,"Budget (<₹1,500)",1,67,2.75,2025-09-01,70.53,3,Yes,62,83.0
+1065,Quiet independent floor,66457,Ishaan,Kharar & Sunny Enclave,Sunny Enclave,30.74143,76.66456,Entire home/apt,1750,"Mid (₹1,500-2,999)",2,10,0.24,2025-07-19,5.71,1,No,109,70.1
+1066,Clean room for travellers,19306,Neha,Kharar & Sunny Enclave,Kharar,30.74737,76.64595,Private room,700,"Budget (<₹1,500)",5,59,1.48,2026-07-03,84.29,1,No,305,16.4
+1067,Fully furnished studio in Phase 5,18675,Kavita,Mohali Phases,Phase 5,30.71652,76.70062,Entire home/apt,2700,"Mid (₹1,500-2,999)",2,70,4.6,2026-09-09,25.93,3,Yes,86,76.4
+1068,Spacious 3BHK family stay,27052,Manpreet,Mohali Phases,Phase 5,30.71873,76.70978,Entire home/apt,2250,"Mid (₹1,500-2,999)",30,45,2.16,2026-03-24,20.0,2,Yes,35,90.4
+1069,Modern 1BHK near Sector 82 (JLPL),91497,Ishaan,Mohali Sectors,Sector 82 (JLPL),30.65983,76.72231,Entire home/apt,2150,"Mid (₹1,500-2,999)",2,92,4.26,2026-01-23,42.79,4,Yes,8,97.8
+1070,Spacious 3BHK family stay,18183,Gurpreet,Mohali Phases,Phase 7,30.71477,76.72953,Entire home/apt,7750,"Luxury (₹6,000+)",1,30,1.53,2025-09-23,3.87,2,Yes,310,15.1
+1071,Quiet independent floor,31280,Aman,Kharar & Sunny Enclave,Landran,30.6909,76.66803,Entire home/apt,2400,"Mid (₹1,500-2,999)",5,19,0.41,2026-09-26,7.92,2,No,68,81.4
+1072,Private room in Phase 11,42963,Gurpreet,Mohali Phases,Phase 11,30.68929,76.72122,Private room,1400,"Budget (<₹1,500)",30,86,2.61,2025-11-10,61.43,4,Yes,334,8.5
+1073,"Premium apartment, Phase 7",34940,Aman,Mohali Phases,Phase 7,30.71122,76.7259,Entire home/apt,3400,"Premium (₹3,000-5,999)",30,10,0.34,2026-10-13,2.94,1,No,225,38.4
+1074,Fully furnished studio in Zirakpur,37895,Kavita,Zirakpur & VIP Road,Zirakpur,30.64396,76.8144,Entire home/apt,1950,"Mid (₹1,500-2,999)",30,66,1.95,2026-05-11,33.85,3,Yes,8,97.8
+1075,Fully furnished studio in Phase 7,70155,Kavita,Mohali Phases,Phase 7,30.71186,76.71871,Entire home/apt,1950,"Mid (₹1,500-2,999)",30,39,1.48,2026-04-25,20.0,5,Yes,192,47.4
+1076,Comfy room with attached bath,59936,Navdeep,Mohali Phases,Phase 10,30.69703,76.73357,Private room,1400,"Budget (<₹1,500)",2,31,0.67,2026-08-02,22.14,2,No,272,25.5
+1077,Spacious 3BHK family stay,50111,Arjun,Mohali Phases,Phase 7,30.70995,76.72551,Entire home/apt,5450,"Premium (₹3,000-5,999)",1,119,3.62,2026-09-15,21.83,4,Yes,248,32.1
+1078,Modern 1BHK near Phase 7,57983,Gurpreet,Mohali Phases,Phase 7,30.70841,76.72235,Entire home/apt,3450,"Premium (₹3,000-5,999)",1,0,0.0,No reviews yet,0.0,3,No,22,94.0
+1079,Fully furnished studio in Phase 3B2,76294,Sandeep,Mohali Phases,Phase 3B2,30.70623,76.71693,Entire home/apt,2900,"Mid (₹1,500-2,999)",5,67,2.18,2025-10-02,23.1,4,Yes,126,65.5
+1080,"Premium apartment, Phase 3B2",80550,Pooja,Mohali Phases,Phase 3B2,30.70969,76.72026,Entire home/apt,2600,"Mid (₹1,500-2,999)",7,46,1.25,2026-01-01,17.69,5,Yes,75,79.5
+1081,Fully furnished studio in Phase 8,13353,Anita,Mohali Phases,Phase 8,30.70048,76.71818,Entire home/apt,2350,"Mid (₹1,500-2,999)",2,34,1.0,2025-08-22,14.47,2,Yes,253,30.7
+1082,Private room in Phase 3B2,87094,Sandeep,Mohali Phases,Phase 3B2,30.71076,76.71719,Private room,1100,"Budget (<₹1,500)",1,42,1.08,2025-10-30,38.18,4,Yes,13,96.4
+1083,Cozy 2BHK with balcony,58801,Simran,Mohali Sectors,Sector 82 (JLPL),30.66038,76.71225,Entire home/apt,6350,"Luxury (₹6,000+)",3,16,1.1,2026-01-13,2.52,2,Yes,337,7.7
+1084,Quiet independent floor,38433,Anita,Airport Road & Aerocity,Airport Road,30.65759,76.7687,Entire home/apt,5150,"Premium (₹3,000-5,999)",7,55,2.0,2026-05-19,10.68,2,Yes,78,78.6
+1085,Quiet independent floor,17132,Manpreet,Mohali Sectors,Sector 67,30.67891,76.74,Entire home/apt,2550,"Mid (₹1,500-2,999)",1,72,3.55,2026-08-26,28.24,3,Yes,276,24.4
+1086,Comfy room with attached bath,37195,Kavita,Mohali Phases,Phase 11,30.69258,76.72048,Private room,600,"Budget (<₹1,500)",1,57,1.25,2026-06-10,95.0,4,Yes,82,77.5
+1087,Spacious 3BHK family stay,61186,Neha,Mohali Sectors,Sector 71,30.69535,76.70088,Entire home/apt,4600,"Premium (₹3,000-5,999)",2,86,2.67,2025-07-16,18.7,2,Yes,149,59.2
+1088,Comfy room with attached bath,69787,Rohit,Zirakpur & VIP Road,Zirakpur,30.64096,76.81995,Private room,900,"Budget (<₹1,500)",3,98,2.49,2025-07-16,108.89,5,Yes,40,89.0
+1089,"Budget private room, AC",43341,Simran,Kharar & Sunny Enclave,Landran,30.68423,76.66733,Private room,950,"Budget (<₹1,500)",1,0,0.0,No reviews yet,0.0,1,No,8,97.8
+1090,Modern 1BHK near Phase 3B2,65317,Ishaan,Mohali Phases,Phase 3B2,30.71471,76.71752,Entire home/apt,1700,"Mid (₹1,500-2,999)",5,154,8.36,2026-04-10,90.59,3,Yes,54,85.2
+1091,"Premium apartment, Phase 8",52004,Ritu,Mohali Phases,Phase 8,30.7075,76.72359,Entire home/apt,2550,"Mid (₹1,500-2,999)",1,18,0.72,2025-11-15,7.06,3,No,176,51.8
+1092,Fully furnished studio in Phase 9,36527,Rohit,Mohali Phases,Phase 9,30.68845,76.72938,Entire home/apt,1300,"Budget (<₹1,500)",1,68,2.34,2026-01-01,52.31,2,Yes,15,95.9
+1093,Spacious 3BHK family stay,77027,Rohit,Mohali Phases,Phase 9,30.69474,76.73488,Entire home/apt,1550,"Mid (₹1,500-2,999)",30,30,0.76,2025-11-27,19.35,1,No,70,80.8
+1094,Cozy 2BHK with balcony,80086,Neha,Mohali Sectors,Sector 82 (JLPL),30.66411,76.71431,Entire home/apt,1250,"Budget (<₹1,500)",3,25,1.7,2026-01-16,20.0,3,Yes,172,52.9
+1095,Quiet independent floor,36891,Arjun,Mohali Sectors,Sector 67,30.6716,76.74642,Entire home/apt,2050,"Mid (₹1,500-2,999)",5,90,1.96,2026-03-04,43.9,1,No,240,34.2
+1096,Peaceful room near Phase 3B2,46767,Rohit,Mohali Phases,Phase 3B2,30.70852,76.727,Private room,1100,"Budget (<₹1,500)",7,45,1.86,2026-01-14,40.91,4,Yes,275,24.7
+1097,Quiet independent floor,18475,Kavita,Mohali Sectors,Sector 66,30.66744,76.75892,Entire home/apt,1750,"Mid (₹1,500-2,999)",30,32,1.98,2026-05-26,18.29,5,Yes,99,72.9
+1098,Peaceful room near Sector 79,76903,Gurpreet,Mohali Sectors,Sector 79,30.69179,76.71264,Private room,1750,"Mid (₹1,500-2,999)",2,38,2.89,2026-06-28,21.71,2,Yes,238,34.8
+1099,Modern 1BHK near Phase 5,18104,Ritu,Mohali Phases,Phase 5,30.72379,76.70693,Entire home/apt,2850,"Mid (₹1,500-2,999)",1,58,1.74,2026-09-06,20.35,2,Yes,312,14.5
+1100,Quiet independent floor,99648,Jasleen,Kharar & Sunny Enclave,Landran,30.69086,76.66835,Entire home/apt,2400,"Mid (₹1,500-2,999)",30,0,0.0,No reviews yet,0.0,2,No,330,9.6
+1101,Comfy room with attached bath,52440,Aman,Mohali Phases,Phase 3B2,30.71649,76.71862,Private room,1350,"Budget (<₹1,500)",1,38,1.58,2025-08-13,28.15,4,Yes,165,54.8
+1102,Peaceful room near VIP Road,79655,Kavita,Zirakpur & VIP Road,VIP Road,30.65791,76.81006,Private room,1750,"Mid (₹1,500-2,999)",2,80,5.24,2026-02-18,45.71,1,No,361,1.1
+1103,"Premium apartment, Phase 5",79480,Aman,Mohali Phases,Phase 5,30.72103,76.71264,Entire home/apt,2600,"Mid (₹1,500-2,999)",1,78,1.65,2025-09-16,30.0,4,Yes,11,97.0
+1104,"Premium apartment, Landran",12052,Manpreet,Kharar & Sunny Enclave,Landran,30.68148,76.66402,Entire home/apt,2700,"Mid (₹1,500-2,999)",2,20,0.53,2026-04-03,7.41,4,No,20,94.5
+1105,Spacious 3BHK family stay,18675,Kavita,Zirakpur & VIP Road,Zirakpur,30.6376,76.82194,Entire home/apt,2600,"Mid (₹1,500-2,999)",2,0,0.0,No reviews yet,0.0,3,No,348,4.7
+1106,Comfy room with attached bath,49169,Vikram,Zirakpur & VIP Road,Dhakoli,30.61422,76.82863,Private room,1150,"Budget (<₹1,500)",30,8,0.18,2025-10-12,6.96,2,No,39,89.3
+1107,Cozy 2BHK with balcony,35310,Pooja,Kharar & Sunny Enclave,Kharar,30.74755,76.64139,Entire home/apt,1800,"Mid (₹1,500-2,999)",1,15,0.63,2026-06-08,8.33,4,No,106,71.0
+1108,Dorm bed in Kharar,61454,Sandeep,Kharar & Sunny Enclave,Kharar,30.74928,76.64638,Shared room,550,"Budget (<₹1,500)",5,36,0.81,2026-03-12,65.45,2,No,295,19.2
+1109,Cozy 2BHK with balcony,44291,Arjun,Airport Road & Aerocity,Aerocity,30.6756,76.78281,Entire home/apt,2850,"Mid (₹1,500-2,999)",7,69,1.74,2025-11-15,24.21,2,Yes,127,65.2
+1110,Quiet independent floor,84485,Karan,Kharar & Sunny Enclave,Kharar,30.74686,76.64909,Entire home/apt,2250,"Mid (₹1,500-2,999)",7,61,2.81,2026-10-27,27.11,6,Yes,119,67.4
+1111,Modern 1BHK near Phase 7,24514,Sandeep,Mohali Phases,Phase 7,30.72335,76.72349,Entire home/apt,2100,"Mid (₹1,500-2,999)",2,64,1.54,2025-07-26,30.48,1,No,181,50.4
+1112,Clean room for travellers,38433,Anita,Mohali Sectors,Sector 79,30.68222,76.71423,Private room,1300,"Budget (<₹1,500)",1,57,1.5,2026-03-01,43.85,2,Yes,298,18.4
+1113,Modern 1BHK near Sector 71,60007,Rohit,Mohali Sectors,Sector 71,30.69771,76.69702,Entire home/apt,2800,"Mid (₹1,500-2,999)",3,33,1.4,2026-09-19,11.79,1,No,172,52.9
+1114,Modern 1BHK near Zirakpur,71473,Anita,Zirakpur & VIP Road,Zirakpur,30.6413,76.81243,Entire home/apt,3950,"Premium (₹3,000-5,999)",3,118,4.17,2026-03-23,29.87,3,Yes,328,10.1
+1115,Cozy 2BHK with balcony,11757,Ishaan,Mohali Sectors,Sector 70,30.69851,76.71348,Entire home/apt,3300,"Premium (₹3,000-5,999)",3,0,0.0,No reviews yet,0.0,2,No,239,34.5
+1116,"Premium apartment, Sector 67",38542,Harpreet,Mohali Sectors,Sector 67,30.673,76.74015,Entire home/apt,2150,"Mid (₹1,500-2,999)",1,46,2.03,2025-09-28,21.4,3,Yes,243,33.4
+1117,Modern 1BHK near Aerocity,13122,Harpreet,Airport Road & Aerocity,Aerocity,30.67432,76.78582,Entire home/apt,3550,"Premium (₹3,000-5,999)",1,31,0.94,2026-01-10,8.73,3,No,332,9.0
+1118,Peaceful room near Phase 9,36527,Rohit,Mohali Phases,Phase 9,30.69261,76.7354,Private room,1650,"Mid (₹1,500-2,999)",7,90,5.44,2025-12-02,54.55,2,Yes,305,16.4
+1119,Peaceful room near Phase 7,59211,Arjun,Mohali Phases,Phase 7,30.71511,76.72694,Private room,1050,"Budget (<₹1,500)",1,20,0.47,2025-11-07,19.05,4,No,68,81.4
+1120,Modern 1BHK near Sector 71,22581,Simran,Mohali Sectors,Sector 71,30.69484,76.69964,Entire home/apt,4650,"Premium (₹3,000-5,999)",1,0,0.0,No reviews yet,0.0,4,No,73,80.0
+1121,"Premium apartment, Sector 67",42997,Ishaan,Mohali Sectors,Sector 67,30.67666,76.7427,Entire home/apt,4750,"Premium (₹3,000-5,999)",30,79,2.06,2025-07-14,16.63,4,Yes,87,76.2
+1122,"Premium apartment, Phase 8",54605,Karan,Mohali Phases,Phase 8,30.70776,76.72033,Entire home/apt,2050,"Mid (₹1,500-2,999)",1,109,4.42,2026-03-03,53.17,2,Yes,279,23.6
+1123,Cozy 2BHK with balcony,38860,Aman,Mohali Sectors,Sector 66,30.67253,76.76363,Entire home/apt,2750,"Mid (₹1,500-2,999)",2,0,0.0,No reviews yet,0.0,2,No,96,73.7
+1124,Dorm bed in Sector 66,50111,Arjun,Mohali Sectors,Sector 66,30.67481,76.75829,Shared room,450,"Budget (<₹1,500)",1,8,0.44,2025-12-06,17.78,4,No,2,99.5
+1125,"Premium apartment, Phase 11",53406,Neha,Mohali Phases,Phase 11,30.68878,76.72204,Entire home/apt,5850,"Premium (₹3,000-5,999)",7,0,0.0,No reviews yet,0.0,5,No,199,45.5
+1126,"Premium apartment, Sector 67",97763,Gurpreet,Mohali Sectors,Sector 67,30.67722,76.74198,Entire home/apt,2650,"Mid (₹1,500-2,999)",30,196,6.71,2026-04-20,73.96,2,Yes,250,31.5
+1127,Spacious 3BHK family stay,93407,Rohit,Airport Road & Aerocity,Airport Road,30.65612,76.77588,Entire home/apt,3850,"Premium (₹3,000-5,999)",1,68,2.7,2026-10-28,17.66,2,Yes,210,42.5
+1128,Private room in Phase 10,78390,Pooja,Mohali Phases,Phase 10,30.69078,76.73225,Private room,950,"Budget (<₹1,500)",2,39,0.99,2026-07-22,41.05,2,No,217,40.5
+1129,Dorm bed in VIP Road,87009,Vikram,Zirakpur & VIP Road,VIP Road,30.64725,76.8106,Shared room,550,"Budget (<₹1,500)",7,100,2.27,2026-05-08,181.82,2,Yes,273,25.2
+1130,Fully furnished studio in Zirakpur,51301,Simran,Zirakpur & VIP Road,Zirakpur,30.64095,76.81377,Entire home/apt,4350,"Premium (₹3,000-5,999)",7,40,1.95,2025-12-14,9.2,3,Yes,340,6.8
+1131,"Premium apartment, Sector 71",94403,Gurpreet,Mohali Sectors,Sector 71,30.69358,76.69024,Entire home/apt,2450,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,1,No,25,93.2
+1132,"Budget private room, AC",22577,Ishaan,Mohali Phases,Phase 11,30.69267,76.72849,Private room,1200,"Budget (<₹1,500)",3,89,1.92,2026-10-19,74.17,1,No,245,32.9
+1133,Dorm bed in Sector 79,61454,Sandeep,Mohali Sectors,Sector 79,30.68892,76.71912,Shared room,800,"Budget (<₹1,500)",2,26,0.73,2026-08-09,32.5,2,No,289,20.8
+1134,"Budget private room, AC",18475,Kavita,Kharar & Sunny Enclave,Landran,30.68816,76.66658,Private room,1300,"Budget (<₹1,500)",30,0,0.0,No reviews yet,0.0,5,No,319,12.6
+1135,Peaceful room near Aerocity,35324,Ritu,Airport Road & Aerocity,Aerocity,30.66069,76.77956,Private room,1400,"Budget (<₹1,500)",2,14,0.58,2025-11-21,10.0,1,No,135,63.0
+1136,"Premium apartment, Kharar",20620,Aman,Kharar & Sunny Enclave,Kharar,30.74641,76.64503,Entire home/apt,1700,"Mid (₹1,500-2,999)",7,42,1.02,2026-09-07,24.71,1,No,293,19.7
+1137,Quiet independent floor,65966,Neha,Mohali Sectors,Sector 79,30.68828,76.72841,Entire home/apt,1650,"Mid (₹1,500-2,999)",1,121,3.8,2026-01-02,73.33,1,No,72,80.3
+1138,Peaceful room near Aerocity,76216,Navdeep,Airport Road & Aerocity,Aerocity,30.67398,76.78458,Private room,2450,"Mid (₹1,500-2,999)",7,51,1.45,2025-10-01,20.82,1,No,43,88.2
+1139,Quiet independent floor,49564,Ritu,Mohali Phases,Phase 10,30.69906,76.73116,Entire home/apt,1700,"Mid (₹1,500-2,999)",2,14,0.43,2025-10-12,8.24,1,No,158,56.7
+1140,Clean room for travellers,23885,Karan,Kharar & Sunny Enclave,Sunny Enclave,30.74254,76.66443,Private room,1350,"Budget (<₹1,500)",1,5,0.4,2025-10-01,3.7,1,No,159,56.4
+1141,Quiet independent floor,21530,Pooja,Mohali Phases,Phase 8,30.70241,76.72283,Entire home/apt,3100,"Premium (₹3,000-5,999)",30,94,2.67,2025-11-06,30.32,3,Yes,363,0.5
+1142,Quiet independent floor,18475,Kavita,Airport Road & Aerocity,Airport Road,30.66259,76.77683,Entire home/apt,4800,"Premium (₹3,000-5,999)",2,103,3.92,2026-11-02,21.46,5,Yes,239,34.5
+1143,Shared room for students,26150,Pooja,Zirakpur & VIP Road,Zirakpur,30.64467,76.81644,Shared room,550,"Budget (<₹1,500)",1,143,3.33,2025-08-13,260.0,2,Yes,105,71.2
+1144,Spacious 3BHK family stay,75428,Jasleen,Mohali Phases,Phase 7,30.71458,76.7243,Entire home/apt,3550,"Premium (₹3,000-5,999)",7,111,2.8,2026-11-16,31.27,3,Yes,45,87.7
+1145,Cozy 2BHK with balcony,31488,Jasleen,Airport Road & Aerocity,Aerocity,30.66805,76.78575,Entire home/apt,2800,"Mid (₹1,500-2,999)",7,82,2.88,2025-12-02,29.29,5,Yes,169,53.7
+1146,Cozy 2BHK with balcony,78265,Karan,Mohali Phases,Phase 5,30.72636,76.71574,Entire home/apt,3150,"Premium (₹3,000-5,999)",3,43,1.44,2026-05-27,13.65,1,No,301,17.5
+1147,Clean room for travellers,33036,Navdeep,Airport Road & Aerocity,IT City,30.66509,76.75256,Private room,1650,"Mid (₹1,500-2,999)",2,114,4.68,2026-10-19,69.09,3,Yes,215,41.1
+1148,"Budget private room, AC",31488,Jasleen,Mohali Phases,Phase 5,30.72265,76.71136,Private room,1300,"Budget (<₹1,500)",2,28,0.74,2026-03-04,21.54,5,No,315,13.7
+1149,"Premium apartment, VIP Road",61713,Anita,Zirakpur & VIP Road,VIP Road,30.65715,76.80234,Entire home/apt,2900,"Mid (₹1,500-2,999)",30,94,3.32,2025-08-22,32.41,2,Yes,196,46.3
+1150,"Premium apartment, Phase 7",24870,Pooja,Mohali Phases,Phase 7,30.71729,76.72259,Entire home/apt,4600,"Premium (₹3,000-5,999)",2,99,3.43,2026-05-04,21.52,1,No,145,60.3
+1151,Fully furnished studio in VIP Road,18750,Pooja,Zirakpur & VIP Road,VIP Road,30.65379,76.80938,Entire home/apt,2200,"Mid (₹1,500-2,999)",1,25,0.59,2026-07-05,11.36,4,No,286,21.6
+1152,Modern 1BHK near Kharar,34825,Karan,Kharar & Sunny Enclave,Kharar,30.74468,76.64514,Entire home/apt,1450,"Budget (<₹1,500)",30,29,0.7,2026-07-14,20.0,1,No,318,12.9
+1153,Comfy room with attached bath,18475,Kavita,Mohali Sectors,Sector 82 (JLPL),30.66957,76.71777,Private room,2150,"Mid (₹1,500-2,999)",5,30,1.65,2026-02-13,13.95,5,Yes,110,69.9
+1154,Quiet independent floor,90826,Neha,Kharar & Sunny Enclave,Kharar,30.74197,76.6432,Entire home/apt,3050,"Premium (₹3,000-5,999)",2,34,0.83,2026-07-28,11.15,3,No,61,83.3
+1155,Private room in Kharar,13353,Anita,Kharar & Sunny Enclave,Kharar,30.74794,76.64504,Private room,850,"Budget (<₹1,500)",2,39,1.62,2026-02-16,45.88,2,Yes,20,94.5
+1156,Clean room for travellers,91771,Arjun,Zirakpur & VIP Road,VIP Road,30.65656,76.80297,Private room,1650,"Mid (₹1,500-2,999)",30,119,6.13,2026-10-02,72.12,1,No,12,96.7
+1157,Quiet independent floor,54555,Kavita,Mohali Phases,Phase 9,30.69275,76.73654,Entire home/apt,1350,"Budget (<₹1,500)",30,0,0.0,No reviews yet,0.0,4,No,318,12.9
+1158,Peaceful room near Sector 82 (JLPL),34501,Simran,Mohali Sectors,Sector 82 (JLPL),30.6593,76.7236,Private room,2100,"Mid (₹1,500-2,999)",2,22,0.48,2026-03-11,10.48,2,No,298,18.4
+1159,Modern 1BHK near Phase 5,76294,Sandeep,Mohali Phases,Phase 5,30.7227,76.70544,Entire home/apt,2550,"Mid (₹1,500-2,999)",30,0,0.0,No reviews yet,0.0,4,No,240,34.2
+1160,Fully furnished studio in Aerocity,78173,Anita,Airport Road & Aerocity,Aerocity,30.66566,76.7877,Entire home/apt,3950,"Premium (₹3,000-5,999)",1,0,0.0,No reviews yet,0.0,3,No,80,78.1
+1161,Modern 1BHK near Phase 8,60328,Jasleen,Mohali Phases,Phase 8,30.69939,76.72481,Entire home/apt,3300,"Premium (₹3,000-5,999)",1,30,0.78,2025-12-11,9.09,2,No,212,41.9
+1162,"Budget private room, AC",54555,Kavita,Mohali Sectors,Sector 82 (JLPL),30.66408,76.72664,Private room,1500,"Mid (₹1,500-2,999)",1,205,12.59,2026-07-03,136.67,4,Yes,291,20.3
+1163,Modern 1BHK near Sector 82 (JLPL),52259,Rajveer,Mohali Sectors,Sector 82 (JLPL),30.65521,76.72456,Entire home/apt,3300,"Premium (₹3,000-5,999)",7,73,2.18,2025-09-09,22.12,2,Yes,105,71.2
+1164,Clean room for travellers,84680,Aman,Mohali Sectors,Sector 70,30.7033,76.70808,Private room,1900,"Mid (₹1,500-2,999)",1,29,0.75,2026-09-14,15.26,2,No,73,80.0
+1165,Clean room for travellers,31948,Jasleen,Mohali Sectors,Sector 79,30.69102,76.71536,Private room,1350,"Budget (<₹1,500)",2,270,9.72,2025-12-30,200.0,2,Yes,215,41.1
+1166,"Premium apartment, Sunny Enclave",59088,Jasleen,Kharar & Sunny Enclave,Sunny Enclave,30.74093,76.6684,Entire home/apt,2550,"Mid (₹1,500-2,999)",30,59,1.5,2026-07-04,23.14,3,Yes,73,80.0
+1167,"Premium apartment, Kharar",49704,Ritu,Kharar & Sunny Enclave,Kharar,30.74258,76.64643,Entire home/apt,2400,"Mid (₹1,500-2,999)",7,24,0.75,2026-03-01,10.0,2,No,227,37.8
+1168,Modern 1BHK near Sector 71,47615,Kavita,Mohali Sectors,Sector 71,30.69246,76.69854,Entire home/apt,2950,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,3,No,146,60.0
+1169,Cozy 2BHK with balcony,90380,Aman,Mohali Sectors,Sector 82 (JLPL),30.66312,76.72501,Entire home/apt,3500,"Premium (₹3,000-5,999)",2,0,0.0,No reviews yet,0.0,3,No,200,45.2
+1170,Quiet independent floor,44291,Arjun,Zirakpur & VIP Road,VIP Road,30.65604,76.80953,Entire home/apt,3100,"Premium (₹3,000-5,999)",30,0,0.0,No reviews yet,0.0,2,No,359,1.6
+1171,Clean room for travellers,78779,Rajveer,Mohali Phases,Phase 7,30.71792,76.72888,Private room,800,"Budget (<₹1,500)",7,0,0.0,No reviews yet,0.0,2,No,228,37.5
+1172,Quiet independent floor,38909,Vikram,Mohali Phases,Phase 7,30.71714,76.7289,Entire home/apt,2700,"Mid (₹1,500-2,999)",3,123,7.08,2026-03-06,45.56,1,No,120,67.1
+1173,Quiet independent floor,76903,Gurpreet,Mohali Phases,Phase 5,30.71713,76.71253,Entire home/apt,4300,"Premium (₹3,000-5,999)",2,136,9.6,2026-10-31,31.63,2,Yes,215,41.1
+1174,Fully furnished studio in Airport Road,17888,Jasleen,Airport Road & Aerocity,Airport Road,30.65742,76.77047,Entire home/apt,2300,"Mid (₹1,500-2,999)",1,152,6.45,2025-11-29,66.09,2,Yes,56,84.7
+1175,Quiet independent floor,89765,Karan,Mohali Sectors,Sector 67,30.67757,76.73841,Entire home/apt,2550,"Mid (₹1,500-2,999)",7,79,1.98,2026-08-26,30.98,2,Yes,189,48.2
+1176,Cozy 2BHK with balcony,96569,Vikram,Kharar & Sunny Enclave,Sunny Enclave,30.73955,76.66723,Entire home/apt,2600,"Mid (₹1,500-2,999)",2,48,1.44,2026-09-22,18.46,1,No,306,16.2
+1177,Comfy room with attached bath,69835,Kavita,Airport Road & Aerocity,Airport Road,30.66306,76.77755,Private room,2400,"Mid (₹1,500-2,999)",3,56,1.58,2026-03-29,23.33,3,Yes,320,12.3
+1178,Private room in Sector 66,70400,Aman,Mohali Sectors,Sector 66,30.66742,76.7573,Private room,1800,"Mid (₹1,500-2,999)",3,146,8.22,2026-08-07,81.11,4,Yes,51,86.0
+1179,Cozy 2BHK with balcony,22581,Simran,Zirakpur & VIP Road,Zirakpur,30.63154,76.81023,Entire home/apt,2800,"Mid (₹1,500-2,999)",1,20,0.6,2026-03-27,7.14,4,No,30,91.8
+1180,Private room in Sunny Enclave,54555,Kavita,Kharar & Sunny Enclave,Sunny Enclave,30.7431,76.66283,Private room,850,"Budget (<₹1,500)",2,0,0.0,No reviews yet,0.0,4,No,325,11.0
+1181,Comfy room with attached bath,42963,Gurpreet,Mohali Phases,Phase 10,30.69049,76.72893,Private room,2350,"Mid (₹1,500-2,999)",5,113,4.32,2026-05-27,48.09,4,Yes,64,82.5
+1182,Quiet independent floor,20307,Rohit,Mohali Sectors,Sector 66,30.67564,76.75727,Entire home/apt,3450,"Premium (₹3,000-5,999)",5,39,1.92,2025-09-16,11.3,1,No,226,38.1
+1183,Fully furnished studio in Phase 11,91233,Anita,Mohali Phases,Phase 11,30.6895,76.72156,Entire home/apt,3400,"Premium (₹3,000-5,999)",2,32,0.68,2026-08-22,9.41,4,No,288,21.1
+1184,Clean room for travellers,90826,Neha,Mohali Phases,Phase 7,30.71489,76.73053,Private room,2400,"Mid (₹1,500-2,999)",7,17,0.86,2025-12-30,7.08,3,No,161,55.9
+1185,Spacious 3BHK family stay,70155,Kavita,Mohali Phases,Phase 7,30.71675,76.73286,Entire home/apt,2750,"Mid (₹1,500-2,999)",30,32,2.54,2026-02-26,11.64,5,Yes,35,90.4
+1186,Private room in VIP Road,59211,Arjun,Zirakpur & VIP Road,VIP Road,30.65647,76.81395,Private room,1200,"Budget (<₹1,500)",30,34,0.85,2026-01-18,28.33,4,No,75,79.5
+1187,Quiet independent floor,90653,Anita,Mohali Sectors,Sector 70,30.69782,76.70794,Entire home/apt,4050,"Premium (₹3,000-5,999)",2,21,0.81,2026-01-14,5.19,2,No,81,77.8
+1188,Dorm bed in Sector 67,71782,Harpreet,Mohali Sectors,Sector 67,30.67671,76.74504,Shared room,750,"Budget (<₹1,500)",2,15,0.4,2026-01-03,20.0,4,No,231,36.7
+1189,Modern 1BHK near IT City,38411,Arjun,Airport Road & Aerocity,IT City,30.65239,76.7497,Entire home/apt,2700,"Mid (₹1,500-2,999)",1,72,3.82,2025-12-13,26.67,2,Yes,228,37.5
+1190,Dorm bed in Sector 79,25353,Anita,Mohali Sectors,Sector 79,30.68374,76.72271,Shared room,550,"Budget (<₹1,500)",30,0,0.0,No reviews yet,0.0,2,No,185,49.3
+1191,Private room in VIP Road,52613,Anita,Zirakpur & VIP Road,VIP Road,30.65908,76.81507,Private room,1500,"Mid (₹1,500-2,999)",2,74,1.92,2025-10-27,49.33,1,No,67,81.6
+1192,Spacious 3BHK family stay,55504,Ritu,Kharar & Sunny Enclave,Kharar,30.74135,76.64238,Entire home/apt,1050,"Budget (<₹1,500)",2,25,0.56,2026-03-31,23.81,2,No,345,5.5
+1193,Private room in Sector 71,54800,Aman,Mohali Sectors,Sector 71,30.69186,76.7073,Private room,2050,"Mid (₹1,500-2,999)",5,0,0.0,No reviews yet,0.0,2,No,293,19.7
+1194,Dorm bed in Sector 66,25909,Vikram,Mohali Sectors,Sector 66,30.67018,76.76303,Shared room,550,"Budget (<₹1,500)",7,28,2.3,2025-11-29,50.91,2,Yes,94,74.2
+1195,Cozy 2BHK with balcony,18475,Kavita,Zirakpur & VIP Road,Dhakoli,30.62146,76.83312,Entire home/apt,1700,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,5,No,52,85.8
+1196,Cozy 2BHK with balcony,51688,Jasleen,Airport Road & Aerocity,IT City,30.65823,76.74983,Entire home/apt,2550,"Mid (₹1,500-2,999)",1,15,0.97,2026-02-10,5.88,2,No,113,69.0
+1197,Peaceful room near VIP Road,57983,Gurpreet,Zirakpur & VIP Road,VIP Road,30.66026,76.81215,Private room,1600,"Mid (₹1,500-2,999)",30,45,1.82,2025-08-13,28.12,3,Yes,216,40.8
+1198,Cozy 2BHK with balcony,11757,Ishaan,Mohali Phases,Phase 7,30.71508,76.72136,Entire home/apt,8100,"Luxury (₹6,000+)",1,45,1.21,2026-08-16,5.56,2,Yes,170,53.4
+1199,Private room in Landran,71782,Harpreet,Kharar & Sunny Enclave,Landran,30.68595,76.66217,Private room,850,"Budget (<₹1,500)",2,0,0.0,No reviews yet,0.0,4,No,188,48.5
+1200,Modern 1BHK near Aerocity,42997,Ishaan,Airport Road & Aerocity,Aerocity,30.66525,76.79126,Entire home/apt,4600,"Premium (₹3,000-5,999)",2,32,1.4,2026-06-29,6.96,4,Yes,126,65.5
+1201,Peaceful room near Phase 7,55504,Ritu,Mohali Phases,Phase 7,30.71115,76.72726,Private room,1400,"Budget (<₹1,500)",1,98,2.39,2026-10-05,70.0,2,Yes,71,80.5
+1202,Modern 1BHK near Sector 82 (JLPL),56189,Vikram,Mohali Sectors,Sector 82 (JLPL),30.65954,76.72623,Entire home/apt,2500,"Mid (₹1,500-2,999)",2,11,0.24,2026-10-13,4.4,5,No,217,40.5
+1203,"Budget private room, AC",17132,Manpreet,Airport Road & Aerocity,Airport Road,30.66628,76.77408,Private room,2400,"Mid (₹1,500-2,999)",1,113,3.15,2026-03-27,47.08,3,Yes,58,84.1
+1204,Private room in Phase 3B2,51664,Ritu,Mohali Phases,Phase 3B2,30.71607,76.72087,Private room,1350,"Budget (<₹1,500)",2,0,0.0,No reviews yet,0.0,1,No,226,38.1
+1205,Comfy room with attached bath,96269,Vikram,Mohali Sectors,Sector 70,30.69634,76.70475,Private room,3050,"Premium (₹3,000-5,999)",7,57,1.24,2026-03-20,18.69,2,Yes,365,0.0
+1206,Private room in Landran,57983,Gurpreet,Kharar & Sunny Enclave,Landran,30.69304,76.6637,Private room,1300,"Budget (<₹1,500)",1,0,0.0,No reviews yet,0.0,3,No,341,6.6
+1207,Shared room for students,35610,Pooja,Mohali Phases,Phase 10,30.70094,76.73435,Shared room,700,"Budget (<₹1,500)",1,86,3.71,2026-06-08,122.86,2,Yes,51,86.0
+1208,Clean room for travellers,58853,Anita,Mohali Sectors,Sector 70,30.69741,76.71158,Private room,1900,"Mid (₹1,500-2,999)",1,67,5.18,2026-04-29,35.26,3,Yes,128,64.9
+1209,Modern 1BHK near Sector 70,37195,Kavita,Mohali Sectors,Sector 70,30.69673,76.70933,Entire home/apt,2900,"Mid (₹1,500-2,999)",5,139,4.62,2026-04-07,47.93,4,Yes,323,11.5
+1210,Fully furnished studio in Phase 11,59049,Vikram,Mohali Phases,Phase 11,30.69384,76.71556,Entire home/apt,2100,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,1,No,109,70.1
+1211,Peaceful room near Zirakpur,37355,Kavita,Zirakpur & VIP Road,Zirakpur,30.64088,76.81319,Private room,2300,"Mid (₹1,500-2,999)",2,131,5.62,2025-12-16,56.96,1,No,236,35.3
+1212,Quiet independent floor,18032,Manpreet,Kharar & Sunny Enclave,Kharar,30.74848,76.64777,Entire home/apt,1650,"Mid (₹1,500-2,999)",2,0,0.0,No reviews yet,0.0,1,No,185,49.3
+1213,Quiet independent floor,26150,Pooja,Mohali Phases,Phase 5,30.72098,76.71259,Entire home/apt,2800,"Mid (₹1,500-2,999)",3,105,2.86,2025-07-26,37.5,2,Yes,52,85.8
+1214,Modern 1BHK near Dhakoli,82440,Aman,Zirakpur & VIP Road,Dhakoli,30.61232,76.83454,Entire home/apt,3300,"Premium (₹3,000-5,999)",30,0,0.0,No reviews yet,0.0,1,No,311,14.8
+1215,Spacious 3BHK family stay,59088,Jasleen,Zirakpur & VIP Road,Zirakpur,30.64614,76.81844,Entire home/apt,2250,"Mid (₹1,500-2,999)",5,0,0.0,No reviews yet,0.0,3,No,182,50.1
+1216,Peaceful room near Phase 10,91496,Navdeep,Mohali Phases,Phase 10,30.69801,76.73495,Private room,1050,"Budget (<₹1,500)",3,56,1.84,2026-03-06,53.33,1,No,84,77.0
+1217,Private room in Landran,12052,Manpreet,Kharar & Sunny Enclave,Landran,30.68333,76.66826,Private room,950,"Budget (<₹1,500)",3,98,5.58,2026-05-26,103.16,4,Yes,253,30.7
+1218,Private room in Phase 5,14041,Simran,Mohali Phases,Phase 5,30.71396,76.71086,Private room,1000,"Budget (<₹1,500)",7,29,2.37,2026-02-13,29.0,2,Yes,68,81.4
+1219,Quiet independent floor,34908,Jasleen,Zirakpur & VIP Road,Dhakoli,30.61497,76.82757,Entire home/apt,1450,"Budget (<₹1,500)",3,63,1.71,2025-10-10,43.45,2,Yes,58,84.1
+1220,Private room in Airport Road,76294,Sandeep,Airport Road & Aerocity,Airport Road,30.6663,76.77751,Private room,1200,"Budget (<₹1,500)",30,0,0.0,No reviews yet,0.0,4,No,172,52.9
+1221,"Premium apartment, Aerocity",42730,Pooja,Airport Road & Aerocity,Aerocity,30.66581,76.78934,Entire home/apt,4400,"Premium (₹3,000-5,999)",2,10,0.36,2025-11-09,2.27,1,No,149,59.2
+1222,Clean room for travellers,37195,Kavita,Mohali Phases,Phase 5,30.72584,76.71668,Private room,1200,"Budget (<₹1,500)",3,71,1.68,2025-08-25,59.17,4,Yes,289,20.8
+1223,Quiet independent floor,70282,Harpreet,Zirakpur & VIP Road,Zirakpur,30.64676,76.81339,Entire home/apt,1450,"Budget (<₹1,500)",5,7,0.2,2026-11-16,4.83,3,No,181,50.4
+1224,Comfy room with attached bath,74534,Sandeep,Mohali Phases,Phase 3B2,30.7124,76.71786,Private room,1600,"Mid (₹1,500-2,999)",3,102,5.6,2026-10-14,63.75,1,No,223,38.9
+1225,"Premium apartment, Phase 9",59936,Navdeep,Mohali Phases,Phase 9,30.69285,76.73167,Entire home/apt,2700,"Mid (₹1,500-2,999)",1,127,9.23,2026-03-11,47.04,2,Yes,60,83.6
+1226,Comfy room with attached bath,51688,Jasleen,Mohali Phases,Phase 7,30.70874,76.71948,Private room,1800,"Mid (₹1,500-2,999)",1,76,1.73,2026-04-09,42.22,2,Yes,154,57.8
+1227,Dorm bed in Sunny Enclave,54759,Rajveer,Kharar & Sunny Enclave,Sunny Enclave,30.73776,76.66644,Shared room,750,"Budget (<₹1,500)",3,104,2.55,2025-09-20,138.67,2,Yes,227,37.8
+1228,Fully furnished studio in Phase 8,25909,Vikram,Mohali Phases,Phase 8,30.70566,76.71826,Entire home/apt,4600,"Premium (₹3,000-5,999)",7,110,3.74,2026-02-09,23.91,2,Yes,365,0.0
+1229,Modern 1BHK near Zirakpur,52004,Ritu,Zirakpur & VIP Road,Zirakpur,30.64488,76.81633,Entire home/apt,1800,"Mid (₹1,500-2,999)",3,148,3.74,2026-06-10,82.22,3,Yes,264,27.7
+1230,Comfy room with attached bath,77210,Pooja,Airport Road & Aerocity,Airport Road,30.6625,76.7743,Private room,1100,"Budget (<₹1,500)",1,53,1.29,2026-03-29,48.18,1,No,207,43.3
+1231,Comfy room with attached bath,59211,Arjun,Mohali Phases,Phase 3B2,30.71354,76.71371,Private room,1600,"Mid (₹1,500-2,999)",3,46,2.29,2026-04-14,28.75,4,Yes,225,38.4
+1232,"Budget private room, AC",50231,Arjun,Mohali Phases,Phase 3B2,30.71341,76.71838,Private room,2400,"Mid (₹1,500-2,999)",5,64,1.52,2026-05-01,26.67,3,Yes,75,79.5
+1233,Comfy room with attached bath,23007,Rohit,Mohali Phases,Phase 3B2,30.70518,76.72271,Private room,1100,"Budget (<₹1,500)",3,29,0.7,2026-09-26,26.36,1,No,195,46.6
+1234,"Premium apartment, Aerocity",41906,Neha,Airport Road & Aerocity,Aerocity,30.67287,76.78224,Entire home/apt,4350,"Premium (₹3,000-5,999)",7,85,4.07,2026-04-18,19.54,1,No,333,8.8
+1235,Quiet independent floor,22581,Simran,Kharar & Sunny Enclave,Kharar,30.74858,76.65422,Entire home/apt,2550,"Mid (₹1,500-2,999)",2,61,2.95,2026-10-07,23.92,4,Yes,47,87.1
+1236,Spacious 3BHK family stay,82741,Simran,Mohali Phases,Phase 9,30.70297,76.73629,Entire home/apt,2950,"Mid (₹1,500-2,999)",1,59,2.68,2025-09-07,20.0,1,No,362,0.8
+1237,"Premium apartment, Landran",69787,Rohit,Kharar & Sunny Enclave,Landran,30.69287,76.67115,Entire home/apt,3400,"Premium (₹3,000-5,999)",1,13,0.39,2026-10-02,3.82,5,No,275,24.7
+1238,Cozy 2BHK with balcony,37535,Kavita,Mohali Phases,Phase 5,30.71559,76.71345,Entire home/apt,2050,"Mid (₹1,500-2,999)",30,0,0.0,No reviews yet,0.0,3,No,250,31.5
+1239,Modern 1BHK near Kharar,54458,Tanvi,Kharar & Sunny Enclave,Kharar,30.7423,76.65091,Entire home/apt,2200,"Mid (₹1,500-2,999)",7,39,0.82,2026-02-03,17.73,3,No,139,61.9
+1240,Peaceful room near VIP Road,80445,Karan,Zirakpur & VIP Road,VIP Road,30.65062,76.80378,Private room,2100,"Mid (₹1,500-2,999)",3,46,1.13,2026-03-26,21.9,4,Yes,259,29.0
+1241,Clean room for travellers,94626,Neha,Kharar & Sunny Enclave,Sunny Enclave,30.74549,76.66539,Private room,900,"Budget (<₹1,500)",1,146,5.24,2026-01-01,162.22,1,No,294,19.5
+1242,Modern 1BHK near Airport Road,96371,Arjun,Airport Road & Aerocity,Airport Road,30.66504,76.7656,Entire home/apt,2450,"Mid (₹1,500-2,999)",2,58,2.05,2026-07-16,23.67,4,Yes,125,65.8
+1243,Quiet independent floor,48970,Pooja,Kharar & Sunny Enclave,Landran,30.68925,76.66855,Entire home/apt,2500,"Mid (₹1,500-2,999)",2,3,0.1,2026-07-30,1.2,1,No,239,34.5
+1244,Shared room for students,90250,Pooja,Mohali Phases,Phase 3B2,30.70671,76.72413,Shared room,650,"Budget (<₹1,500)",2,227,4.87,2025-10-07,349.23,1,No,341,6.6
+1245,Quiet independent floor,25353,Anita,Mohali Phases,Phase 8,30.70389,76.72029,Entire home/apt,2900,"Mid (₹1,500-2,999)",1,56,2.36,2026-11-13,19.31,2,Yes,43,88.2
+1246,"Budget private room, AC",80818,Tanvi,Mohali Phases,Phase 7,30.71582,76.72612,Private room,1650,"Mid (₹1,500-2,999)",7,53,4.16,2026-04-25,32.12,4,Yes,230,37.0
+1247,Shared room for students,23638,Tanvi,Mohali Sectors,Sector 71,30.69781,76.71138,Shared room,800,"Budget (<₹1,500)",2,133,4.85,2026-10-09,166.25,1,No,231,36.7
+1248,Peaceful room near Sunny Enclave,95838,Tanvi,Kharar & Sunny Enclave,Sunny Enclave,30.74153,76.65733,Private room,950,"Budget (<₹1,500)",2,32,0.93,2026-11-02,33.68,3,No,106,71.0
+1249,Cozy 2BHK with balcony,89765,Karan,Airport Road & Aerocity,Aerocity,30.6692,76.78191,Entire home/apt,5950,"Premium (₹3,000-5,999)",30,50,1.48,2026-10-28,8.4,2,Yes,233,36.2
+1250,Fully furnished studio in Landran,65120,Aman,Kharar & Sunny Enclave,Landran,30.69071,76.671,Entire home/apt,1800,"Mid (₹1,500-2,999)",2,85,2.08,2026-04-21,47.22,2,Yes,29,92.1
+1251,"Premium apartment, Phase 7",38542,Harpreet,Mohali Phases,Phase 7,30.70659,76.72122,Entire home/apt,3250,"Premium (₹3,000-5,999)",2,24,0.7,2025-12-20,7.38,3,No,59,83.8
+1252,Fully furnished studio in Sunny Enclave,73046,Neha,Kharar & Sunny Enclave,Sunny Enclave,30.75012,76.66203,Entire home/apt,1450,"Budget (<₹1,500)",2,0,0.0,No reviews yet,0.0,2,No,298,18.4
+1253,Peaceful room near Phase 8,80550,Pooja,Mohali Phases,Phase 8,30.70372,76.7191,Private room,1350,"Budget (<₹1,500)",7,42,1.17,2025-11-28,31.11,5,Yes,338,7.4
+1254,Peaceful room near Phase 10,74572,Manpreet,Mohali Phases,Phase 10,30.6973,76.73007,Private room,1000,"Budget (<₹1,500)",2,81,2.61,2026-09-26,81.0,2,Yes,167,54.2
+1255,Cozy 2BHK with balcony,51402,Harpreet,Airport Road & Aerocity,IT City,30.65942,76.75092,Entire home/apt,5550,"Premium (₹3,000-5,999)",7,120,3.91,2026-03-08,21.62,3,Yes,157,57.0
+1256,Spacious 3BHK family stay,91497,Ishaan,Zirakpur & VIP Road,Dhakoli,30.61432,76.82447,Entire home/apt,1600,"Mid (₹1,500-2,999)",30,28,1.65,2026-10-01,17.5,4,Yes,86,76.4
+1257,Cozy 2BHK with balcony,42562,Harpreet,Airport Road & Aerocity,Aerocity,30.66703,76.78158,Entire home/apt,7200,"Luxury (₹6,000+)",7,39,2.09,2026-07-10,5.42,3,Yes,65,82.2
+1258,Private room in Phase 3B2,70400,Aman,Mohali Phases,Phase 3B2,30.71367,76.72566,Private room,750,"Budget (<₹1,500)",30,43,1.29,2026-08-09,57.33,4,Yes,21,94.2
+1259,Cozy 2BHK with balcony,87009,Vikram,Airport Road & Aerocity,Aerocity,30.67128,76.78179,Entire home/apt,3800,"Premium (₹3,000-5,999)",3,17,0.62,2025-12-07,4.47,2,No,53,85.5
+1260,Cozy 2BHK with balcony,91233,Anita,Mohali Phases,Phase 3B2,30.70714,76.71335,Entire home/apt,4600,"Premium (₹3,000-5,999)",2,28,1.85,2026-01-25,6.09,4,Yes,3,99.2
+1261,Cozy 2BHK with balcony,29312,Manpreet,Zirakpur & VIP Road,Zirakpur,30.63603,76.82709,Entire home/apt,3150,"Premium (₹3,000-5,999)",5,64,5.12,2026-03-31,20.32,1,No,124,66.0
+1262,Spacious 3BHK family stay,27991,Arjun,Airport Road & Aerocity,IT City,30.65339,76.75089,Entire home/apt,2250,"Mid (₹1,500-2,999)",1,216,12.35,2026-04-29,96.0,2,Yes,364,0.3
+1263,Peaceful room near Phase 8,39323,Gurpreet,Mohali Phases,Phase 8,30.70158,76.71367,Private room,1400,"Budget (<₹1,500)",2,42,2.1,2026-02-10,30.0,1,No,330,9.6
+1264,"Budget private room, AC",83261,Simran,Mohali Phases,Phase 5,30.71965,76.71281,Private room,1950,"Mid (₹1,500-2,999)",3,121,3.45,2026-08-05,62.05,4,Yes,300,17.8
+1265,Quiet independent floor,19696,Navdeep,Mohali Phases,Phase 8,30.7047,76.70989,Entire home/apt,4850,"Premium (₹3,000-5,999)",2,52,2.51,2026-04-12,10.72,3,Yes,347,4.9
+1266,Peaceful room near Dhakoli,24959,Rajveer,Zirakpur & VIP Road,Dhakoli,30.61082,76.82753,Private room,900,"Budget (<₹1,500)",30,158,3.87,2026-03-21,175.56,3,Yes,164,55.1
+1267,Fully furnished studio in Sector 70,73362,Harpreet,Mohali Sectors,Sector 70,30.7031,76.70631,Entire home/apt,3000,"Premium (₹3,000-5,999)",7,29,1.07,2026-07-01,9.67,3,Yes,148,59.5
+1268,Private room in Kharar,26429,Vikram,Kharar & Sunny Enclave,Kharar,30.74478,76.64324,Private room,600,"Budget (<₹1,500)",30,22,0.7,2025-09-06,36.67,1,No,55,84.9
+1269,"Premium apartment, Aerocity",84047,Rohit,Airport Road & Aerocity,Aerocity,30.67572,76.78577,Entire home/apt,5400,"Premium (₹3,000-5,999)",2,14,0.41,2025-11-02,2.59,1,No,107,70.7
+1270,Comfy room with attached bath,91055,Kavita,Mohali Sectors,Sector 82 (JLPL),30.66002,76.72278,Private room,1300,"Budget (<₹1,500)",7,66,1.58,2025-09-01,50.77,2,Yes,116,68.2
+1271,Clean room for travellers,27991,Arjun,Mohali Phases,Phase 7,30.71215,76.72735,Private room,800,"Budget (<₹1,500)",7,39,0.81,2026-06-12,48.75,2,No,175,52.1
+1272,"Budget private room, AC",18522,Harpreet,Zirakpur & VIP Road,VIP Road,30.65215,76.8094,Private room,1500,"Mid (₹1,500-2,999)",7,30,1.0,2026-10-09,20.0,1,No,232,36.4
+1273,Cozy 2BHK with balcony,83949,Vikram,Mohali Phases,Phase 11,30.69346,76.72685,Entire home/apt,2250,"Mid (₹1,500-2,999)",5,54,2.0,2026-05-11,24.0,1,No,212,41.9
+1274,Cozy 2BHK with balcony,74572,Manpreet,Mohali Sectors,Sector 82 (JLPL),30.65114,76.72112,Entire home/apt,3800,"Premium (₹3,000-5,999)",5,28,1.07,2026-08-28,7.37,2,Yes,362,0.8
+1275,Quiet independent floor,36423,Gurpreet,Airport Road & Aerocity,Airport Road,30.66492,76.76673,Entire home/apt,5500,"Premium (₹3,000-5,999)",2,5,0.13,2025-07-27,0.91,3,No,177,51.5
+1276,Private room in Aerocity,47422,Harpreet,Airport Road & Aerocity,Aerocity,30.67175,76.78612,Private room,2450,"Mid (₹1,500-2,999)",7,19,0.6,2026-01-20,7.76,4,No,340,6.8
+1277,Clean room for travellers,16112,Manpreet,Zirakpur & VIP Road,VIP Road,30.65824,76.81223,Private room,1050,"Budget (<₹1,500)",3,96,2.46,2026-09-28,91.43,2,Yes,164,55.1
+1278,Spacious 3BHK family stay,49169,Vikram,Mohali Phases,Phase 7,30.71543,76.72799,Entire home/apt,2100,"Mid (₹1,500-2,999)",30,95,6.52,2026-08-14,45.24,2,Yes,112,69.3
+1279,"Premium apartment, Sector 71",87272,Manpreet,Mohali Sectors,Sector 71,30.69256,76.70553,Entire home/apt,2400,"Mid (₹1,500-2,999)",2,110,2.33,2026-08-01,45.83,3,Yes,282,22.7
+1280,Spacious 3BHK family stay,54605,Karan,Mohali Sectors,Sector 67,30.67007,76.73842,Entire home/apt,3450,"Premium (₹3,000-5,999)",2,45,1.19,2026-04-22,13.04,2,Yes,357,2.2
+1281,Comfy room with attached bath,71782,Harpreet,Mohali Sectors,Sector 70,30.69469,76.70713,Private room,1050,"Budget (<₹1,500)",3,55,1.91,2026-09-04,52.38,4,Yes,351,3.8
+1282,Clean room for travellers,96371,Arjun,Mohali Phases,Phase 7,30.71047,76.72202,Private room,1550,"Mid (₹1,500-2,999)",30,57,1.45,2026-03-10,36.77,4,Yes,256,29.9
+1283,Fully furnished studio in Phase 7,13367,Rohit,Mohali Phases,Phase 7,30.7156,76.72353,Entire home/apt,3250,"Premium (₹3,000-5,999)",30,29,0.65,2026-04-30,8.92,1,No,79,78.4
+1284,Dorm bed in Phase 10,71782,Harpreet,Mohali Phases,Phase 10,30.69499,76.73811,Shared room,800,"Budget (<₹1,500)",3,0,0.0,No reviews yet,0.0,4,No,296,18.9
+1285,Fully furnished studio in Phase 11,91497,Ishaan,Mohali Phases,Phase 11,30.69449,76.72263,Entire home/apt,1350,"Budget (<₹1,500)",3,24,1.45,2026-05-07,17.78,4,Yes,5,98.6
+1286,Modern 1BHK near Sector 70,37779,Rajveer,Mohali Sectors,Sector 70,30.69845,76.71149,Entire home/apt,3400,"Premium (₹3,000-5,999)",30,70,1.64,2026-07-12,20.59,3,Yes,201,44.9
+1287,Comfy room with attached bath,69938,Tanvi,Airport Road & Aerocity,Aerocity,30.67082,76.7879,Private room,1250,"Budget (<₹1,500)",1,56,1.33,2025-12-15,44.8,2,Yes,291,20.3
+1288,Private room in Aerocity,96371,Arjun,Airport Road & Aerocity,Aerocity,30.66749,76.79286,Private room,1900,"Mid (₹1,500-2,999)",5,33,0.79,2026-09-17,17.37,4,No,240,34.2
+1289,"Premium apartment, Sector 67",82427,Rohit,Mohali Sectors,Sector 67,30.68148,76.73813,Entire home/apt,3650,"Premium (₹3,000-5,999)",5,114,3.62,2025-08-12,31.23,1,No,141,61.4
+1290,"Budget private room, AC",94423,Gurpreet,Mohali Sectors,Sector 67,30.68438,76.74157,Private room,1300,"Budget (<₹1,500)",5,106,5.85,2026-04-17,81.54,2,Yes,328,10.1
+1291,Modern 1BHK near Phase 8,56859,Rajveer,Mohali Phases,Phase 8,30.70174,76.71518,Entire home/apt,2850,"Mid (₹1,500-2,999)",5,156,8.89,2025-10-04,54.74,1,No,44,87.9
+1292,Cozy 2BHK with balcony,58801,Simran,Mohali Sectors,Sector 82 (JLPL),30.66671,76.72125,Entire home/apt,3000,"Premium (₹3,000-5,999)",3,114,2.8,2026-05-23,38.0,2,Yes,99,72.9
+1293,Quiet independent floor,80086,Neha,Mohali Phases,Phase 11,30.69015,76.72417,Entire home/apt,1850,"Mid (₹1,500-2,999)",1,51,1.32,2026-07-28,27.57,3,Yes,343,6.0
+1294,Modern 1BHK near Phase 3B2,87272,Manpreet,Mohali Phases,Phase 3B2,30.71247,76.71527,Entire home/apt,2750,"Mid (₹1,500-2,999)",2,24,1.28,2026-06-19,8.73,3,Yes,10,97.3
+1295,"Premium apartment, Sector 67",58853,Anita,Mohali Sectors,Sector 67,30.67761,76.73812,Entire home/apt,3650,"Premium (₹3,000-5,999)",2,187,8.25,2026-05-29,51.23,3,Yes,56,84.7
+1296,Clean room for travellers,84680,Aman,Mohali Sectors,Sector 70,30.70036,76.69914,Private room,700,"Budget (<₹1,500)",2,39,1.62,2026-04-04,55.71,2,Yes,16,95.6
+1297,Peaceful room near Phase 8,80818,Tanvi,Mohali Phases,Phase 8,30.70847,76.71969,Private room,2050,"Mid (₹1,500-2,999)",30,167,4.68,2025-07-09,81.46,4,Yes,337,7.7
+1298,Clean room for travellers,80822,Harpreet,Mohali Sectors,Sector 82 (JLPL),30.6547,76.72978,Private room,2250,"Mid (₹1,500-2,999)",3,18,0.44,2026-03-16,8.0,2,No,102,72.1
+1299,Comfy room with attached bath,82682,Harpreet,Mohali Sectors,Sector 82 (JLPL),30.65535,76.723,Private room,1350,"Budget (<₹1,500)",2,38,1.3,2026-11-06,28.15,2,Yes,163,55.3
+1300,"Premium apartment, IT City",72762,Harpreet,Airport Road & Aerocity,IT City,30.65387,76.75098,Entire home/apt,2250,"Mid (₹1,500-2,999)",7,30,1.27,2026-04-03,13.33,1,No,321,12.1
+1301,Modern 1BHK near Aerocity,18750,Pooja,Airport Road & Aerocity,Aerocity,30.67543,76.79163,Entire home/apt,6250,"Luxury (₹6,000+)",7,24,0.89,2025-07-29,3.84,4,No,11,97.0
+1302,Clean room for travellers,74519,Rajveer,Airport Road & Aerocity,Aerocity,30.66338,76.78912,Private room,1500,"Mid (₹1,500-2,999)",2,65,2.16,2026-07-24,43.33,2,Yes,316,13.4
+1303,Cozy 2BHK with balcony,24814,Sandeep,Mohali Phases,Phase 11,30.69327,76.71841,Entire home/apt,4650,"Premium (₹3,000-5,999)",1,0,0.0,No reviews yet,0.0,2,No,130,64.4
+1304,Modern 1BHK near Kharar,60804,Ritu,Kharar & Sunny Enclave,Kharar,30.74293,76.64501,Entire home/apt,900,"Budget (<₹1,500)",2,62,1.71,2026-05-30,68.89,1,No,189,48.2
+1305,Fully furnished studio in Sector 79,53406,Neha,Mohali Sectors,Sector 79,30.68935,76.71553,Entire home/apt,3600,"Premium (₹3,000-5,999)",30,36,0.92,2025-07-13,10.0,5,No,210,42.5
+1306,Cozy 2BHK with balcony,35310,Pooja,Mohali Sectors,Sector 70,30.70205,76.70603,Entire home/apt,2800,"Mid (₹1,500-2,999)",1,32,1.08,2026-01-28,11.43,4,Yes,346,5.2
+1307,Shared room for students,65317,Ishaan,Airport Road & Aerocity,Aerocity,30.6658,76.78871,Shared room,950,"Budget (<₹1,500)",2,86,2.88,2025-10-31,90.53,3,Yes,77,78.9
+1308,Dorm bed in Sector 66,49343,Gurpreet,Mohali Sectors,Sector 66,30.66477,76.76319,Shared room,500,"Budget (<₹1,500)",7,72,3.05,2025-08-08,144.0,2,Yes,38,89.6
+1309,Private room in Sector 71,79480,Aman,Mohali Sectors,Sector 71,30.69537,76.70382,Private room,1750,"Mid (₹1,500-2,999)",5,72,2.56,2025-12-17,41.14,4,Yes,343,6.0
+1310,Private room in Sunny Enclave,64647,Rohit,Kharar & Sunny Enclave,Sunny Enclave,30.73825,76.66306,Private room,1000,"Budget (<₹1,500)",2,84,3.85,2026-09-03,84.0,2,Yes,257,29.6
+1311,Cozy 2BHK with balcony,78173,Anita,Zirakpur & VIP Road,Zirakpur,30.64526,76.82153,Entire home/apt,4150,"Premium (₹3,000-5,999)",7,135,2.82,2025-12-10,32.53,3,Yes,113,69.0
+1312,"Premium apartment, Zirakpur",80086,Neha,Zirakpur & VIP Road,Zirakpur,30.64962,76.82379,Entire home/apt,1800,"Mid (₹1,500-2,999)",30,61,1.66,2025-10-05,33.89,3,Yes,160,56.2
+1313,Quiet independent floor,21481,Simran,Mohali Sectors,Sector 71,30.697,76.70047,Entire home/apt,3500,"Premium (₹3,000-5,999)",1,38,1.72,2026-06-01,10.86,2,Yes,40,89.0
+1314,Quiet independent floor,11945,Karan,Mohali Sectors,Sector 71,30.69645,76.69641,Entire home/apt,3350,"Premium (₹3,000-5,999)",7,71,2.51,2026-04-22,21.19,1,No,267,26.8
+1315,Peaceful room near Kharar,85751,Arjun,Kharar & Sunny Enclave,Kharar,30.75201,76.63917,Private room,1300,"Budget (<₹1,500)",30,61,1.29,2026-05-03,46.92,1,No,136,62.7
+1316,Cozy 2BHK with balcony,19771,Arjun,Mohali Phases,Phase 11,30.69132,76.72872,Entire home/apt,3200,"Premium (₹3,000-5,999)",30,49,1.44,2026-04-15,15.31,2,Yes,311,14.8
+1317,Comfy room with attached bath,59821,Simran,Kharar & Sunny Enclave,Landran,30.68527,76.66839,Private room,1050,"Budget (<₹1,500)",1,51,2.11,2026-09-05,48.57,1,No,221,39.5
+1318,Quiet independent floor,36423,Gurpreet,Mohali Sectors,Sector 71,30.70236,76.70155,Entire home/apt,2100,"Mid (₹1,500-2,999)",1,230,6.58,2026-01-29,109.52,3,Yes,133,63.6
+1319,Fully furnished studio in Phase 7,52440,Aman,Mohali Phases,Phase 7,30.70143,76.72082,Entire home/apt,2200,"Mid (₹1,500-2,999)",1,8,0.32,2026-04-11,3.64,4,No,199,45.5
+1320,Cozy 2BHK with balcony,36423,Gurpreet,Mohali Phases,Phase 5,30.72206,76.70622,Entire home/apt,4550,"Premium (₹3,000-5,999)",2,66,2.38,2025-12-16,14.51,3,Yes,269,26.3
+1321,Comfy room with attached bath,49343,Gurpreet,Kharar & Sunny Enclave,Landran,30.68353,76.66828,Private room,900,"Budget (<₹1,500)",2,0,0.0,No reviews yet,0.0,2,No,288,21.1
+1322,"Premium apartment, Phase 5",59088,Jasleen,Mohali Phases,Phase 5,30.73041,76.70685,Entire home/apt,1500,"Mid (₹1,500-2,999)",5,39,0.83,2026-07-03,26.0,3,No,274,24.9
+1323,Spacious 3BHK family stay,79438,Tanvi,Mohali Phases,Phase 10,30.7001,76.73828,Entire home/apt,2300,"Mid (₹1,500-2,999)",3,0,0.0,No reviews yet,0.0,1,No,115,68.5
+1324,Spacious 3BHK family stay,12044,Ritu,Mohali Sectors,Sector 66,30.664,76.75922,Entire home/apt,2300,"Mid (₹1,500-2,999)",7,51,1.78,2026-03-28,22.17,2,Yes,267,26.8
+1325,Modern 1BHK near Phase 8,37535,Kavita,Mohali Phases,Phase 8,30.70463,76.72107,Entire home/apt,3400,"Premium (₹3,000-5,999)",30,47,2.29,2026-03-05,13.82,3,Yes,202,44.7
+1326,"Budget private room, AC",55093,Anita,Mohali Phases,Phase 11,30.69444,76.72047,Private room,1300,"Budget (<₹1,500)",30,64,1.59,2025-10-24,49.23,3,Yes,14,96.2
+1327,"Budget private room, AC",62887,Rohit,Kharar & Sunny Enclave,Sunny Enclave,30.74362,76.65302,Private room,1500,"Mid (₹1,500-2,999)",7,0,0.0,No reviews yet,0.0,1,No,300,17.8
+1328,"Budget private room, AC",71473,Anita,Mohali Phases,Phase 3B2,30.71083,76.72797,Private room,1250,"Budget (<₹1,500)",2,33,1.95,2026-07-04,26.4,3,Yes,267,26.8
+1329,Private room in Landran,22713,Anita,Kharar & Sunny Enclave,Landran,30.69001,76.66308,Private room,1050,"Budget (<₹1,500)",7,96,4.41,2025-08-09,91.43,1,No,219,40.0
+1330,Quiet independent floor,80264,Ritu,Zirakpur & VIP Road,Zirakpur,30.63855,76.81511,Entire home/apt,3400,"Premium (₹3,000-5,999)",2,14,0.44,2026-01-06,4.12,2,No,141,61.4
+1331,Fully furnished studio in Sector 66,14041,Simran,Mohali Sectors,Sector 66,30.6594,76.75864,Entire home/apt,3600,"Premium (₹3,000-5,999)",2,81,2.19,2025-09-25,22.5,2,Yes,172,52.9
+1332,Modern 1BHK near Phase 7,40085,Karan,Mohali Phases,Phase 7,30.71525,76.72527,Entire home/apt,3600,"Premium (₹3,000-5,999)",1,58,2.59,2026-03-23,16.11,1,No,259,29.0
+1333,Private room in Aerocity,96371,Arjun,Airport Road & Aerocity,Aerocity,30.67791,76.78458,Private room,1900,"Mid (₹1,500-2,999)",1,13,0.54,2025-09-21,6.84,4,No,132,63.8
+1334,"Budget private room, AC",52440,Aman,Mohali Phases,Phase 7,30.71632,76.71949,Private room,1450,"Budget (<₹1,500)",2,49,1.41,2025-10-22,33.79,4,Yes,19,94.8
+1335,Peaceful room near Sector 66,97242,Harpreet,Mohali Sectors,Sector 66,30.66221,76.75565,Private room,2700,"Mid (₹1,500-2,999)",5,34,1.68,2026-06-29,12.59,2,Yes,229,37.3
+1336,Fully furnished studio in VIP Road,18750,Pooja,Zirakpur & VIP Road,VIP Road,30.65144,76.80983,Entire home/apt,2150,"Mid (₹1,500-2,999)",1,108,5.2,2026-07-20,50.23,4,Yes,135,63.0
+1337,Fully furnished studio in Dhakoli,54348,Jasleen,Zirakpur & VIP Road,Dhakoli,30.60914,76.82743,Entire home/apt,2800,"Mid (₹1,500-2,999)",2,50,1.86,2026-10-19,17.86,4,Yes,110,69.9
+1338,"Budget private room, AC",94242,Harpreet,Kharar & Sunny Enclave,Sunny Enclave,30.75161,76.66438,Private room,650,"Budget (<₹1,500)",2,81,1.8,2026-06-16,124.62,2,Yes,312,14.5
+1339,Peaceful room near Phase 11,54458,Tanvi,Mohali Phases,Phase 11,30.69109,76.72149,Private room,750,"Budget (<₹1,500)",5,35,1.76,2026-03-04,46.67,3,Yes,343,6.0
+1340,"Premium apartment, Airport Road",56189,Vikram,Airport Road & Aerocity,Airport Road,30.66167,76.76658,Entire home/apt,2950,"Mid (₹1,500-2,999)",7,48,1.26,2025-12-29,16.27,5,Yes,185,49.3
+1341,Spacious 3BHK family stay,20438,Tanvi,Airport Road & Aerocity,IT City,30.65395,76.74962,Entire home/apt,5000,"Premium (₹3,000-5,999)",3,57,2.42,2025-11-19,11.4,2,Yes,311,14.8
+1342,Modern 1BHK near Sector 67,92440,Aman,Mohali Sectors,Sector 67,30.67565,76.74331,Entire home/apt,3500,"Premium (₹3,000-5,999)",3,69,3.34,2026-01-16,19.71,2,Yes,145,60.3
+1343,Modern 1BHK near Aerocity,62129,Vikram,Airport Road & Aerocity,Aerocity,30.67215,76.78546,Entire home/apt,2300,"Mid (₹1,500-2,999)",1,61,1.9,2025-10-30,26.52,2,Yes,20,94.5
+1344,Fully furnished studio in Phase 3B2,33716,Navdeep,Mohali Phases,Phase 3B2,30.71956,76.72454,Entire home/apt,1550,"Mid (₹1,500-2,999)",2,61,2.0,2026-10-21,39.35,1,No,101,72.3
+1345,Spacious 3BHK family stay,21365,Karan,Mohali Phases,Phase 8,30.70704,76.71428,Entire home/apt,4150,"Premium (₹3,000-5,999)",2,44,2.53,2026-09-26,10.6,4,Yes,151,58.6
+1346,Quiet independent floor,21481,Simran,Mohali Sectors,Sector 79,30.68429,76.71235,Entire home/apt,3200,"Premium (₹3,000-5,999)",2,74,2.76,2025-08-11,23.12,2,Yes,133,63.6
+1347,Backpacker bed near Phase 7,87272,Manpreet,Mohali Phases,Phase 7,30.7216,76.71924,Shared room,500,"Budget (<₹1,500)",3,82,6.4,2025-09-07,164.0,3,Yes,314,14.0
+1348,"Premium apartment, Phase 7",42997,Ishaan,Mohali Phases,Phase 7,30.71831,76.72363,Entire home/apt,3100,"Premium (₹3,000-5,999)",30,18,0.4,2025-09-28,5.81,4,No,19,94.8
+1349,Modern 1BHK near Landran,81009,Vikram,Kharar & Sunny Enclave,Landran,30.69012,76.66292,Entire home/apt,1550,"Mid (₹1,500-2,999)",2,25,0.53,2026-08-20,16.13,1,No,121,66.8
+1350,Peaceful room near Dhakoli,23707,Rohit,Zirakpur & VIP Road,Dhakoli,30.61126,76.82796,Private room,1100,"Budget (<₹1,500)",1,0,0.0,No reviews yet,0.0,2,No,261,28.5
+1351,"Budget private room, AC",69696,Navdeep,Mohali Sectors,Sector 82 (JLPL),30.6633,76.71445,Private room,1350,"Budget (<₹1,500)",30,21,0.96,2025-08-13,15.56,1,No,173,52.6
+1352,Cozy 2BHK with balcony,81541,Simran,Kharar & Sunny Enclave,Landran,30.67977,76.65949,Entire home/apt,3250,"Premium (₹3,000-5,999)",5,20,0.74,2026-01-17,6.15,2,No,109,70.1
+1353,Fully furnished studio in Dhakoli,54163,Gurpreet,Zirakpur & VIP Road,Dhakoli,30.61512,76.82993,Entire home/apt,1550,"Mid (₹1,500-2,999)",30,97,5.13,2025-11-26,62.58,3,Yes,193,47.1
+1354,Private room in Phase 7,28212,Manpreet,Mohali Phases,Phase 7,30.71888,76.72309,Private room,1450,"Budget (<₹1,500)",5,109,3.22,2026-08-06,75.17,3,Yes,43,88.2
+1355,Dorm bed in Sector 70,51402,Harpreet,Mohali Sectors,Sector 70,30.69745,76.7054,Shared room,550,"Budget (<₹1,500)",30,64,2.24,2026-05-30,116.36,3,Yes,19,94.8
+1356,Private room in Sector 67,70400,Aman,Mohali Sectors,Sector 67,30.67904,76.73899,Private room,2450,"Mid (₹1,500-2,999)",2,19,0.67,2026-07-20,7.76,4,No,25,93.2
+1357,Quiet independent floor,50111,Arjun,Mohali Phases,Phase 5,30.72942,76.71417,Entire home/apt,1900,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,4,No,342,6.3
+1358,Cozy 2BHK with balcony,42751,Arjun,Kharar & Sunny Enclave,Sunny Enclave,30.74618,76.67059,Entire home/apt,1700,"Mid (₹1,500-2,999)",5,42,1.21,2026-07-23,24.71,2,Yes,160,56.2
+1359,Comfy room with attached bath,79480,Aman,Mohali Sectors,Sector 70,30.70192,76.71049,Private room,1300,"Budget (<₹1,500)",1,65,3.38,2026-02-17,50.0,4,Yes,239,34.5
+1360,Spacious 3BHK family stay,93407,Rohit,Mohali Sectors,Sector 70,30.69767,76.70688,Entire home/apt,2000,"Mid (₹1,500-2,999)",7,14,0.4,2025-11-09,7.0,2,No,324,11.2
+1361,Modern 1BHK near Phase 7,80445,Karan,Mohali Phases,Phase 7,30.7105,76.72241,Entire home/apt,2350,"Mid (₹1,500-2,999)",5,56,1.71,2025-08-13,23.83,4,Yes,278,23.8
+1362,Modern 1BHK near Phase 8,90409,Vikram,Mohali Phases,Phase 8,30.7002,76.72197,Entire home/apt,1450,"Budget (<₹1,500)",3,155,4.57,2026-05-13,106.9,1,No,315,13.7
+1363,Peaceful room near Zirakpur,18501,Simran,Zirakpur & VIP Road,Zirakpur,30.63982,76.81698,Private room,1200,"Budget (<₹1,500)",5,172,5.05,2025-11-08,143.33,1,No,131,64.1
+1364,Backpacker bed near Phase 3B2,22620,Aman,Mohali Phases,Phase 3B2,30.71243,76.72105,Shared room,700,"Budget (<₹1,500)",1,80,3.28,2026-08-18,114.29,2,Yes,335,8.2
+1365,Cozy 2BHK with balcony,31488,Jasleen,Mohali Phases,Phase 8,30.69985,76.7113,Entire home/apt,5050,"Premium (₹3,000-5,999)",30,13,0.39,2026-07-15,2.57,5,No,213,41.6
+1366,Peaceful room near Phase 10,34027,Rohit,Mohali Phases,Phase 10,30.69614,76.72987,Private room,950,"Budget (<₹1,500)",3,75,3.41,2026-08-30,78.95,2,Yes,317,13.2
+1367,Private room in Sector 71,46767,Rohit,Mohali Sectors,Sector 71,30.69847,76.69365,Private room,1650,"Mid (₹1,500-2,999)",30,141,3.98,2025-10-26,85.45,4,Yes,119,67.4
+1368,Spacious 3BHK family stay,55450,Pooja,Mohali Sectors,Sector 82 (JLPL),30.66134,76.71905,Entire home/apt,2800,"Mid (₹1,500-2,999)",5,0,0.0,No reviews yet,0.0,1,No,176,51.8
+1369,Shared room for students,96688,Jasleen,Mohali Sectors,Sector 71,30.69461,76.70571,Shared room,450,"Budget (<₹1,500)",1,114,3.12,2025-10-24,253.33,2,Yes,79,78.4
+1370,"Budget private room, AC",37195,Kavita,Mohali Phases,Phase 5,30.72513,76.70606,Private room,1750,"Mid (₹1,500-2,999)",2,21,1.11,2026-05-01,12.0,4,Yes,160,56.2
+1371,Dorm bed in Phase 9,31054,Sandeep,Mohali Phases,Phase 9,30.68562,76.73849,Shared room,400,"Budget (<₹1,500)",5,105,2.87,2026-04-16,262.5,1,No,53,85.5
+1372,Comfy room with attached bath,64647,Rohit,Kharar & Sunny Enclave,Landran,30.69071,76.67508,Private room,2100,"Mid (₹1,500-2,999)",1,19,0.79,2026-01-26,9.05,2,No,122,66.6
+1373,Dorm bed in Aerocity,97805,Karan,Airport Road & Aerocity,Aerocity,30.67054,76.78576,Shared room,900,"Budget (<₹1,500)",2,144,5.15,2026-05-26,160.0,1,No,267,26.8
+1374,Modern 1BHK near Aerocity,23707,Rohit,Airport Road & Aerocity,Aerocity,30.66664,76.78709,Entire home/apt,2700,"Mid (₹1,500-2,999)",3,42,1.7,2025-11-17,15.56,2,Yes,14,96.2
+1375,Clean room for travellers,50231,Arjun,Airport Road & Aerocity,Airport Road,30.66076,76.77318,Private room,1250,"Budget (<₹1,500)",7,63,1.72,2025-08-11,50.4,3,Yes,270,26.0
+1376,"Premium apartment, Sunny Enclave",54800,Aman,Kharar & Sunny Enclave,Sunny Enclave,30.74502,76.66388,Entire home/apt,3350,"Premium (₹3,000-5,999)",1,62,1.35,2025-10-23,18.51,2,Yes,337,7.7
+1377,Fully furnished studio in Phase 5,70282,Harpreet,Mohali Phases,Phase 5,30.72298,76.71347,Entire home/apt,3750,"Premium (₹3,000-5,999)",30,0,0.0,No reviews yet,0.0,3,No,341,6.6
+1378,"Budget private room, AC",49304,Ritu,Mohali Sectors,Sector 66,30.6678,76.76726,Private room,1400,"Budget (<₹1,500)",2,55,2.68,2025-09-06,39.29,1,No,91,75.1
+1379,Dorm bed in Sector 79,18750,Pooja,Mohali Sectors,Sector 79,30.68373,76.717,Shared room,800,"Budget (<₹1,500)",2,24,0.55,2026-02-27,30.0,4,No,318,12.9
+1380,"Budget private room, AC",35610,Pooja,Mohali Sectors,Sector 66,30.66431,76.75352,Private room,1250,"Budget (<₹1,500)",2,134,4.12,2026-02-24,107.2,2,Yes,246,32.6
+1381,Modern 1BHK near Landran,49158,Tanvi,Kharar & Sunny Enclave,Landran,30.68171,76.66802,Entire home/apt,2600,"Mid (₹1,500-2,999)",2,78,2.54,2025-09-27,30.0,2,Yes,165,54.8
+1382,"Budget private room, AC",51301,Simran,Mohali Sectors,Sector 71,30.70044,76.69343,Private room,750,"Budget (<₹1,500)",7,80,3.56,2026-11-17,106.67,3,Yes,245,32.9
+1383,Cozy 2BHK with balcony,79480,Aman,Kharar & Sunny Enclave,Sunny Enclave,30.7434,76.66803,Entire home/apt,2050,"Mid (₹1,500-2,999)",5,23,0.96,2026-05-30,11.22,4,No,94,74.2
+1384,Quiet independent floor,41274,Sandeep,Kharar & Sunny Enclave,Landran,30.68168,76.67091,Entire home/apt,2350,"Mid (₹1,500-2,999)",1,17,0.57,2025-08-11,7.23,1,No,46,87.4
+1385,Backpacker bed near Sector 71,38112,Manpreet,Mohali Sectors,Sector 71,30.6921,76.70228,Shared room,450,"Budget (<₹1,500)",30,122,3.23,2026-04-09,271.11,1,No,210,42.5
+1386,"Budget private room, AC",24959,Rajveer,Zirakpur & VIP Road,Zirakpur,30.64573,76.82321,Private room,1550,"Mid (₹1,500-2,999)",30,50,1.86,2025-10-20,32.26,3,Yes,194,46.8
+1387,Quiet independent floor,18104,Ritu,Mohali Sectors,Sector 82 (JLPL),30.65606,76.72468,Entire home/apt,3150,"Premium (₹3,000-5,999)",1,41,1.09,2026-01-21,13.02,2,Yes,338,7.4
+1388,Private room in Landran,47422,Harpreet,Kharar & Sunny Enclave,Landran,30.67758,76.66717,Private room,1700,"Mid (₹1,500-2,999)",30,177,5.04,2026-04-13,104.12,4,Yes,222,39.2
+1389,Private room in Sector 66,50540,Aman,Mohali Sectors,Sector 66,30.6703,76.75622,Private room,1800,"Mid (₹1,500-2,999)",5,88,5.47,2026-04-23,48.89,2,Yes,179,51.0
+1390,Private room in Sector 71,85576,Navdeep,Mohali Sectors,Sector 71,30.69337,76.69839,Private room,1400,"Budget (<₹1,500)",30,48,3.22,2025-10-17,34.29,2,Yes,323,11.5
+1391,Spacious 3BHK family stay,27052,Manpreet,Mohali Sectors,Sector 79,30.68587,76.71709,Entire home/apt,3900,"Premium (₹3,000-5,999)",2,94,2.42,2025-11-14,24.1,2,Yes,46,87.4
+1392,Quiet independent floor,80053,Anita,Mohali Phases,Phase 5,30.71815,76.71053,Entire home/apt,3300,"Premium (₹3,000-5,999)",3,73,2.92,2026-07-13,22.12,3,Yes,330,9.6
+1393,"Premium apartment, Sector 67",73464,Ritu,Mohali Sectors,Sector 67,30.67924,76.73747,Entire home/apt,2000,"Mid (₹1,500-2,999)",1,148,5.45,2025-09-30,74.0,2,Yes,352,3.6
+1394,Private room in Zirakpur,95838,Tanvi,Zirakpur & VIP Road,Zirakpur,30.6372,76.81421,Private room,1350,"Budget (<₹1,500)",2,12,0.27,2026-09-26,8.89,3,No,301,17.5
+1395,"Premium apartment, Aerocity",20438,Tanvi,Airport Road & Aerocity,Aerocity,30.67162,76.7851,Entire home/apt,2450,"Mid (₹1,500-2,999)",7,110,3.22,2026-02-21,44.9,2,Yes,352,3.6
+1396,Fully furnished studio in Phase 8,81412,Manpreet,Mohali Phases,Phase 8,30.70385,76.71393,Entire home/apt,3550,"Premium (₹3,000-5,999)",7,25,1.73,2025-10-03,7.04,1,No,322,11.8
+1397,Clean room for travellers,21365,Karan,Mohali Sectors,Sector 66,30.67537,76.76253,Private room,2250,"Mid (₹1,500-2,999)",30,73,4.14,2026-03-20,32.44,4,Yes,23,93.7
+1398,Cozy 2BHK with balcony,94242,Harpreet,Mohali Phases,Phase 8,30.7104,76.72098,Entire home/apt,2000,"Mid (₹1,500-2,999)",1,49,1.06,2026-01-03,24.5,2,Yes,13,96.4
+1399,"Premium apartment, Phase 3B2",17127,Rohit,Mohali Phases,Phase 3B2,30.72214,76.71976,Entire home/apt,2700,"Mid (₹1,500-2,999)",5,0,0.0,No reviews yet,0.0,2,No,180,50.7
+1400,Cozy 2BHK with balcony,25766,Neha,Zirakpur & VIP Road,VIP Road,30.65597,76.8006,Entire home/apt,2350,"Mid (₹1,500-2,999)",7,90,2.32,2025-10-08,38.3,6,Yes,359,1.6
+1401,"Premium apartment, Sector 70",42963,Gurpreet,Mohali Sectors,Sector 70,30.70003,76.70567,Entire home/apt,3200,"Premium (₹3,000-5,999)",3,13,0.33,2025-12-01,4.06,4,No,332,9.0
+1402,Peaceful room near Phase 11,28246,Neha,Mohali Phases,Phase 11,30.69154,76.72411,Private room,1100,"Budget (<₹1,500)",7,50,1.34,2025-10-30,45.45,2,Yes,298,18.4
+1403,Fully furnished studio in Sector 82 (JLPL),17888,Jasleen,Mohali Sectors,Sector 82 (JLPL),30.6565,76.71803,Entire home/apt,2950,"Mid (₹1,500-2,999)",2,56,2.09,2025-11-26,18.98,2,Yes,263,27.9
+1404,Cozy 2BHK with balcony,31488,Jasleen,Mohali Phases,Phase 3B2,30.71299,76.71741,Entire home/apt,4500,"Premium (₹3,000-5,999)",2,182,8.0,2025-10-04,40.44,5,Yes,84,77.0
+1405,Clean room for travellers,87245,Karan,Mohali Phases,Phase 10,30.69967,76.72981,Private room,1200,"Budget (<₹1,500)",30,49,1.71,2026-03-27,40.83,1,No,80,78.1
+1406,Quiet independent floor,25766,Neha,Airport Road & Aerocity,IT City,30.66872,76.75061,Entire home/apt,3700,"Premium (₹3,000-5,999)",2,46,1.44,2025-08-09,12.43,6,Yes,105,71.2
+1407,Peaceful room near Aerocity,17599,Rajveer,Airport Road & Aerocity,Aerocity,30.67265,76.77987,Private room,1550,"Mid (₹1,500-2,999)",3,3,0.17,2026-06-05,1.94,2,No,222,39.2
+1408,Modern 1BHK near Dhakoli,43628,Jasleen,Zirakpur & VIP Road,Dhakoli,30.61655,76.8313,Entire home/apt,3350,"Premium (₹3,000-5,999)",2,101,7.47,2026-05-08,30.15,1,No,351,3.8
+1409,Dorm bed in Aerocity,18292,Manpreet,Airport Road & Aerocity,Aerocity,30.66762,76.79471,Shared room,600,"Budget (<₹1,500)",3,37,1.19,2026-03-05,61.67,1,No,9,97.5
+1410,Spacious 3BHK family stay,35310,Pooja,Mohali Sectors,Sector 70,30.70127,76.70547,Entire home/apt,2350,"Mid (₹1,500-2,999)",1,55,1.18,2026-02-09,23.4,4,Yes,229,37.3
+1411,Clean room for travellers,84945,Karan,Kharar & Sunny Enclave,Sunny Enclave,30.7485,76.66851,Private room,900,"Budget (<₹1,500)",5,15,0.83,2025-10-27,16.67,2,No,321,12.1
+1412,Modern 1BHK near Zirakpur,68485,Karan,Zirakpur & VIP Road,Zirakpur,30.6453,76.82177,Entire home/apt,3750,"Premium (₹3,000-5,999)",7,203,5.7,2025-07-26,54.13,2,Yes,292,20.0
+1413,Peaceful room near IT City,59190,Pooja,Airport Road & Aerocity,IT City,30.65196,76.75757,Private room,1150,"Budget (<₹1,500)",2,0,0.0,No reviews yet,0.0,2,No,282,22.7
+1414,Fully furnished studio in VIP Road,47422,Harpreet,Zirakpur & VIP Road,VIP Road,30.65709,76.80892,Entire home/apt,3800,"Premium (₹3,000-5,999)",2,0,0.0,No reviews yet,0.0,4,No,293,19.7
+1415,Modern 1BHK near Kharar,97224,Ritu,Kharar & Sunny Enclave,Kharar,30.74518,76.63844,Entire home/apt,1700,"Mid (₹1,500-2,999)",2,0,0.0,No reviews yet,0.0,1,No,57,84.4
+1416,Private room in Zirakpur,22581,Simran,Zirakpur & VIP Road,Zirakpur,30.63459,76.82101,Private room,3050,"Premium (₹3,000-5,999)",5,18,0.58,2025-10-29,5.9,4,No,80,78.1
+1417,Private room in Phase 7,75428,Jasleen,Mohali Phases,Phase 7,30.71628,76.72485,Private room,850,"Budget (<₹1,500)",2,61,1.69,2025-12-15,71.76,3,Yes,195,46.6
+1418,Spacious 3BHK family stay,90170,Pooja,Airport Road & Aerocity,IT City,30.6608,76.75482,Entire home/apt,4050,"Premium (₹3,000-5,999)",3,41,0.99,2025-12-11,10.12,2,No,166,54.5
+1419,Cozy 2BHK with balcony,33502,Harpreet,Mohali Sectors,Sector 70,30.6934,76.70385,Entire home/apt,2400,"Mid (₹1,500-2,999)",30,0,0.0,No reviews yet,0.0,2,No,312,14.5
+1420,"Budget private room, AC",13122,Harpreet,Mohali Sectors,Sector 79,30.69012,76.72263,Private room,3000,"Premium (₹3,000-5,999)",7,51,2.89,2026-04-10,17.0,3,Yes,169,53.7
+1421,"Budget private room, AC",46919,Rajveer,Airport Road & Aerocity,Aerocity,30.67799,76.79175,Private room,1850,"Mid (₹1,500-2,999)",2,135,4.75,2025-09-07,72.97,1,No,320,12.3
+1422,Comfy room with attached bath,53798,Tanvi,Zirakpur & VIP Road,Dhakoli,30.61404,76.83021,Private room,1350,"Budget (<₹1,500)",1,76,2.91,2026-02-06,56.3,2,Yes,262,28.2
+1423,"Premium apartment, Dhakoli",47615,Kavita,Zirakpur & VIP Road,Dhakoli,30.6173,76.82939,Entire home/apt,3600,"Premium (₹3,000-5,999)",1,0,0.0,No reviews yet,0.0,3,No,241,34.0
+1424,"Budget private room, AC",17132,Manpreet,Mohali Phases,Phase 10,30.69396,76.72917,Private room,1350,"Budget (<₹1,500)",3,39,1.32,2026-01-06,28.89,3,Yes,49,86.6
+1425,Private room in Sunny Enclave,69787,Rohit,Kharar & Sunny Enclave,Sunny Enclave,30.74606,76.66498,Private room,1400,"Budget (<₹1,500)",7,32,2.21,2026-09-25,22.86,5,Yes,42,88.5
+1426,"Premium apartment, Sunny Enclave",18675,Kavita,Kharar & Sunny Enclave,Sunny Enclave,30.75583,76.65491,Entire home/apt,1350,"Budget (<₹1,500)",1,131,8.09,2025-10-16,97.04,3,Yes,355,2.7
+1427,Fully furnished studio in Sector 66,55031,Arjun,Mohali Sectors,Sector 66,30.66439,76.76638,Entire home/apt,2600,"Mid (₹1,500-2,999)",2,52,1.24,2025-11-23,20.0,1,No,0,100.0
+1428,Fully furnished studio in Phase 7,80053,Anita,Mohali Phases,Phase 7,30.7138,76.73022,Entire home/apt,4300,"Premium (₹3,000-5,999)",2,57,2.2,2026-10-06,13.26,3,Yes,0,100.0
+1429,"Premium apartment, Phase 3B2",78390,Pooja,Mohali Phases,Phase 3B2,30.71427,76.71835,Entire home/apt,2300,"Mid (₹1,500-2,999)",1,24,0.77,2026-10-29,10.43,2,No,113,69.0
+1430,Quiet independent floor,53406,Neha,Kharar & Sunny Enclave,Sunny Enclave,30.74945,76.66481,Entire home/apt,1900,"Mid (₹1,500-2,999)",2,63,3.57,2026-07-18,33.16,5,Yes,224,38.6
+1431,Comfy room with attached bath,15846,Neha,Mohali Sectors,Sector 71,30.69805,76.70019,Private room,1300,"Budget (<₹1,500)",2,19,1.23,2026-02-18,14.62,2,Yes,110,69.9
+1432,Clean room for travellers,49158,Tanvi,Zirakpur & VIP Road,Dhakoli,30.61745,76.82465,Private room,1600,"Mid (₹1,500-2,999)",2,49,2.0,2026-06-01,30.62,2,Yes,155,57.5
+1433,Spacious 3BHK family stay,49501,Simran,Mohali Sectors,Sector 70,30.69879,76.70718,Entire home/apt,2250,"Mid (₹1,500-2,999)",3,66,4.95,2025-07-22,29.33,2,Yes,250,31.5
+1434,Private room in Dhakoli,52812,Manpreet,Zirakpur & VIP Road,Dhakoli,30.61832,76.82937,Private room,2350,"Mid (₹1,500-2,999)",2,10,0.34,2026-07-10,4.26,1,No,288,21.1
+1435,Quiet independent floor,52258,Tanvi,Mohali Sectors,Sector 67,30.67352,76.74062,Entire home/apt,2050,"Mid (₹1,500-2,999)",1,90,4.01,2025-08-15,43.9,3,Yes,179,51.0
+1436,Quiet independent floor,49704,Ritu,Kharar & Sunny Enclave,Kharar,30.74067,76.64918,Entire home/apt,2350,"Mid (₹1,500-2,999)",1,76,2.71,2026-07-17,32.34,2,Yes,53,85.5
+1437,Spacious 3BHK family stay,97763,Gurpreet,Mohali Phases,Phase 5,30.71871,76.70451,Entire home/apt,1050,"Budget (<₹1,500)",1,215,5.18,2025-10-06,204.76,2,Yes,227,37.8
+1438,Peaceful room near Sector 79,80550,Pooja,Mohali Sectors,Sector 79,30.68896,76.71463,Private room,2750,"Mid (₹1,500-2,999)",2,20,1.31,2026-02-09,7.27,5,Yes,225,38.4
+1439,Modern 1BHK near Kharar,52259,Rajveer,Kharar & Sunny Enclave,Kharar,30.74312,76.64491,Entire home/apt,1750,"Mid (₹1,500-2,999)",2,186,11.63,2025-08-03,106.29,2,Yes,164,55.1
+1440,"Premium apartment, VIP Road",42751,Arjun,Zirakpur & VIP Road,VIP Road,30.66001,76.81378,Entire home/apt,2200,"Mid (₹1,500-2,999)",7,5,0.17,2026-04-06,2.27,2,No,9,97.5
+1441,Modern 1BHK near Landran,54458,Tanvi,Kharar & Sunny Enclave,Landran,30.68994,76.66792,Entire home/apt,1250,"Budget (<₹1,500)",7,119,7.87,2025-07-10,95.2,3,Yes,77,78.9
+1442,Fully furnished studio in Phase 3B2,11990,Pooja,Mohali Phases,Phase 3B2,30.70994,76.71629,Entire home/apt,2650,"Mid (₹1,500-2,999)",2,59,1.44,2025-11-25,22.26,4,Yes,353,3.3
+1443,"Premium apartment, Sector 66",61713,Anita,Mohali Sectors,Sector 66,30.66918,76.76705,Entire home/apt,2550,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,2,No,127,65.2
+1444,Clean room for travellers,52398,Tanvi,Mohali Phases,Phase 3B2,30.71468,76.70833,Private room,1250,"Budget (<₹1,500)",2,67,1.79,2025-09-06,53.6,2,Yes,87,76.2
+1445,"Budget private room, AC",46767,Rohit,Mohali Phases,Phase 5,30.71993,76.71014,Private room,2100,"Mid (₹1,500-2,999)",2,16,0.58,2026-01-25,7.62,4,No,171,53.2
+1446,Peaceful room near Airport Road,84945,Karan,Airport Road & Aerocity,Airport Road,30.66842,76.76469,Private room,1700,"Mid (₹1,500-2,999)",5,48,2.16,2025-09-08,28.24,2,Yes,183,49.9
+1447,"Budget private room, AC",31488,Jasleen,Airport Road & Aerocity,IT City,30.65655,76.75596,Private room,1500,"Mid (₹1,500-2,999)",3,98,2.13,2025-08-18,65.33,5,Yes,127,65.2
+1448,Private room in Sunny Enclave,47615,Kavita,Kharar & Sunny Enclave,Sunny Enclave,30.7405,76.66885,Private room,1050,"Budget (<₹1,500)",30,126,3.38,2026-04-04,120.0,3,Yes,117,67.9
+1449,Spacious 3BHK family stay,41217,Ishaan,Zirakpur & VIP Road,Zirakpur,30.64258,76.82033,Entire home/apt,3300,"Premium (₹3,000-5,999)",1,34,0.95,2026-06-23,10.3,2,No,321,12.1
+1450,Quiet independent floor,24814,Sandeep,Kharar & Sunny Enclave,Sunny Enclave,30.74205,76.66332,Entire home/apt,2200,"Mid (₹1,500-2,999)",7,45,1.34,2026-10-15,20.45,2,Yes,7,98.1
+1451,Comfy room with attached bath,74519,Rajveer,Kharar & Sunny Enclave,Kharar,30.74406,76.65091,Private room,800,"Budget (<₹1,500)",1,0,0.0,No reviews yet,0.0,2,No,43,88.2
+1452,Shared room for students,53406,Neha,Mohali Phases,Phase 3B2,30.71288,76.72271,Shared room,450,"Budget (<₹1,500)",2,63,2.02,2025-12-30,140.0,5,Yes,74,79.7
+1453,Comfy room with attached bath,16112,Manpreet,Mohali Phases,Phase 9,30.69753,76.73768,Private room,900,"Budget (<₹1,500)",2,61,3.78,2026-07-25,67.78,2,Yes,339,7.1
+1454,Fully furnished studio in Aerocity,21365,Karan,Airport Road & Aerocity,Aerocity,30.66138,76.78925,Entire home/apt,1850,"Mid (₹1,500-2,999)",5,45,1.38,2025-08-19,24.32,4,Yes,306,16.2
+1455,Private room in Zirakpur,17735,Kavita,Zirakpur & VIP Road,Zirakpur,30.64291,76.81506,Private room,850,"Budget (<₹1,500)",2,132,5.93,2025-08-16,155.29,1,No,360,1.4
+1456,"Premium apartment, Phase 3B2",54163,Gurpreet,Mohali Phases,Phase 3B2,30.71596,76.72739,Entire home/apt,1800,"Mid (₹1,500-2,999)",7,38,1.19,2026-03-09,21.11,3,Yes,317,13.2
+1457,Quiet independent floor,82682,Harpreet,Mohali Sectors,Sector 71,30.69475,76.69787,Entire home/apt,4150,"Premium (₹3,000-5,999)",2,133,6.37,2026-04-21,32.05,2,Yes,362,0.8
+1458,"Budget private room, AC",59211,Arjun,Airport Road & Aerocity,Airport Road,30.67076,76.77066,Private room,1050,"Budget (<₹1,500)",5,38,2.14,2025-09-02,36.19,4,Yes,161,55.9
+1459,Fully furnished studio in Phase 3B2,79105,Karan,Mohali Phases,Phase 3B2,30.71204,76.72053,Entire home/apt,1600,"Mid (₹1,500-2,999)",1,15,0.86,2025-10-26,9.38,2,No,4,98.9
+1460,"Budget private room, AC",91055,Kavita,Mohali Sectors,Sector 67,30.68439,76.73897,Private room,1250,"Budget (<₹1,500)",1,72,2.96,2026-08-05,57.6,2,Yes,187,48.8
+1461,Quiet independent floor,69787,Rohit,Zirakpur & VIP Road,Zirakpur,30.63986,76.81787,Entire home/apt,2250,"Mid (₹1,500-2,999)",3,18,0.54,2026-10-31,8.0,5,No,67,81.6
+1462,"Budget private room, AC",44872,Manpreet,Airport Road & Aerocity,Airport Road,30.67094,76.76398,Private room,1900,"Mid (₹1,500-2,999)",30,28,0.65,2026-07-12,14.74,1,No,28,92.3
+1463,Quiet independent floor,83261,Simran,Mohali Phases,Phase 9,30.69589,76.74233,Entire home/apt,2600,"Mid (₹1,500-2,999)",30,52,3.2,2026-02-28,20.0,4,Yes,262,28.2
+1464,"Premium apartment, Landran",50231,Arjun,Kharar & Sunny Enclave,Landran,30.69061,76.66829,Entire home/apt,1300,"Budget (<₹1,500)",2,40,1.16,2025-08-28,30.77,3,Yes,354,3.0
+1465,Shared room for students,86106,Neha,Mohali Sectors,Sector 66,30.67082,76.7598,Shared room,400,"Budget (<₹1,500)",7,43,0.92,2025-09-21,107.5,3,No,272,25.5
+1466,Quiet independent floor,93259,Rajveer,Kharar & Sunny Enclave,Landran,30.69315,76.66936,Entire home/apt,1400,"Budget (<₹1,500)",2,106,8.39,2025-07-09,75.71,2,Yes,58,84.1
+1467,Clean room for travellers,87094,Sandeep,Mohali Phases,Phase 10,30.70549,76.73297,Private room,1950,"Mid (₹1,500-2,999)",1,89,2.93,2026-08-27,45.64,4,Yes,110,69.9
+1468,Private room in Sector 82 (JLPL),21365,Karan,Mohali Sectors,Sector 82 (JLPL),30.6585,76.72562,Private room,2300,"Mid (₹1,500-2,999)",2,67,1.5,2026-07-08,29.13,4,Yes,73,80.0
+1469,Private room in Sector 67,87094,Sandeep,Mohali Sectors,Sector 67,30.678,76.74065,Private room,1400,"Budget (<₹1,500)",7,14,0.38,2026-06-08,10.0,4,No,259,29.0
+1470,"Premium apartment, Phase 10",69938,Tanvi,Mohali Phases,Phase 10,30.69682,76.73201,Entire home/apt,1950,"Mid (₹1,500-2,999)",5,0,0.0,No reviews yet,0.0,2,No,343,6.0
+1471,Fully furnished studio in Zirakpur,26262,Harpreet,Zirakpur & VIP Road,Zirakpur,30.64654,76.81562,Entire home/apt,2250,"Mid (₹1,500-2,999)",2,32,0.69,2025-07-14,14.22,1,No,121,66.8
+1472,Clean room for travellers,35310,Pooja,Mohali Phases,Phase 8,30.70763,76.71855,Private room,1600,"Mid (₹1,500-2,999)",2,98,2.31,2026-11-12,61.25,4,Yes,176,51.8
+1473,Comfy room with attached bath,83261,Simran,Mohali Phases,Phase 5,30.71947,76.71166,Private room,1400,"Budget (<₹1,500)",7,32,1.6,2026-04-15,22.86,4,Yes,324,11.2
+1474,Peaceful room near Sector 66,28212,Manpreet,Mohali Sectors,Sector 66,30.67084,76.7644,Private room,2100,"Mid (₹1,500-2,999)",2,0,0.0,No reviews yet,0.0,3,No,166,54.5
+1475,Cozy 2BHK with balcony,54759,Rajveer,Airport Road & Aerocity,IT City,30.65473,76.74377,Entire home/apt,5000,"Premium (₹3,000-5,999)",1,33,1.11,2026-04-14,6.6,2,Yes,157,57.0
+1476,Quiet independent floor,71473,Anita,Kharar & Sunny Enclave,Kharar,30.74166,76.64497,Entire home/apt,2850,"Mid (₹1,500-2,999)",1,58,1.68,2026-06-16,20.35,3,Yes,138,62.2
+1477,Spacious 3BHK family stay,52398,Tanvi,Zirakpur & VIP Road,Dhakoli,30.62005,76.83236,Entire home/apt,2300,"Mid (₹1,500-2,999)",3,42,1.02,2026-02-19,18.26,2,Yes,169,53.7
+1478,Backpacker bed near Phase 10,84485,Karan,Mohali Phases,Phase 10,30.70134,76.72596,Shared room,500,"Budget (<₹1,500)",2,120,9.75,2026-01-25,240.0,6,Yes,223,38.9
+1479,"Premium apartment, Sector 67",73046,Neha,Mohali Sectors,Sector 67,30.67866,76.73943,Entire home/apt,1550,"Mid (₹1,500-2,999)",3,0,0.0,No reviews yet,0.0,2,No,333,8.8
+1480,"Premium apartment, Phase 7",12773,Anita,Mohali Phases,Phase 7,30.70997,76.73006,Entire home/apt,3100,"Premium (₹3,000-5,999)",5,85,3.63,2025-10-13,27.42,1,No,177,51.5
+1481,Cozy 2BHK with balcony,70500,Aman,Mohali Sectors,Sector 82 (JLPL),30.65,76.71767,Entire home/apt,4400,"Premium (₹3,000-5,999)",2,14,0.44,2026-02-01,3.18,1,No,139,61.9
+1482,Cozy 2BHK with balcony,80264,Ritu,Zirakpur & VIP Road,Dhakoli,30.62464,76.83157,Entire home/apt,4050,"Premium (₹3,000-5,999)",2,57,1.34,2026-05-28,14.07,2,Yes,242,33.7
+1483,Peaceful room near IT City,51019,Rajveer,Airport Road & Aerocity,IT City,30.65631,76.74928,Private room,1900,"Mid (₹1,500-2,999)",2,29,0.97,2025-10-29,15.26,1,No,282,22.7
+1484,Spacious 3BHK family stay,25766,Neha,Mohali Sectors,Sector 82 (JLPL),30.66038,76.71814,Entire home/apt,4550,"Premium (₹3,000-5,999)",1,41,1.36,2026-05-04,9.01,6,Yes,45,87.7
+1485,Backpacker bed near Sector 67,50111,Arjun,Mohali Sectors,Sector 67,30.66976,76.74787,Shared room,550,"Budget (<₹1,500)",7,75,1.74,2025-08-09,136.36,4,Yes,180,50.7
+1486,Clean room for travellers,84365,Karan,Zirakpur & VIP Road,Zirakpur,30.65047,76.81473,Private room,1200,"Budget (<₹1,500)",5,47,0.99,2026-10-01,39.17,1,No,288,21.1
+1487,Fully furnished studio in Sector 71,50540,Aman,Mohali Sectors,Sector 71,30.68811,76.70328,Entire home/apt,2300,"Mid (₹1,500-2,999)",1,88,5.17,2026-08-09,38.26,2,Yes,120,67.1
+1488,Modern 1BHK near Phase 7,17127,Rohit,Mohali Phases,Phase 7,30.7127,76.7288,Entire home/apt,5300,"Premium (₹3,000-5,999)",1,17,0.55,2025-12-06,3.21,2,No,192,47.4
+1489,Private room in Sector 66,25766,Neha,Mohali Sectors,Sector 66,30.67476,76.75838,Private room,1000,"Budget (<₹1,500)",2,50,3.14,2026-05-27,50.0,6,Yes,145,60.3
+1490,Clean room for travellers,80445,Karan,Mohali Phases,Phase 5,30.71741,76.71184,Private room,950,"Budget (<₹1,500)",1,68,2.88,2025-07-21,71.58,4,Yes,37,89.9
+1491,Clean room for travellers,90380,Aman,Mohali Phases,Phase 8,30.7073,76.72504,Private room,1450,"Budget (<₹1,500)",7,108,3.7,2026-01-22,74.48,3,Yes,295,19.2
+1492,Backpacker bed near Phase 3B2,83261,Simran,Mohali Phases,Phase 3B2,30.71194,76.71752,Shared room,400,"Budget (<₹1,500)",3,25,1.13,2025-12-03,62.5,4,Yes,214,41.4
+1493,Modern 1BHK near Sector 70,80550,Pooja,Mohali Sectors,Sector 70,30.6988,76.71053,Entire home/apt,2100,"Mid (₹1,500-2,999)",1,83,2.24,2026-08-25,39.52,5,Yes,331,9.3
+1494,Comfy room with attached bath,37895,Kavita,Airport Road & Aerocity,Aerocity,30.67433,76.78392,Private room,3650,"Premium (₹3,000-5,999)",5,15,0.38,2025-09-21,4.11,3,No,306,16.2
+1495,Comfy room with attached bath,28246,Neha,Mohali Sectors,Sector 66,30.66742,76.75418,Private room,2800,"Mid (₹1,500-2,999)",2,16,0.64,2026-09-19,5.71,2,No,64,82.5
+1496,Private room in Sector 67,39687,Rohit,Mohali Sectors,Sector 67,30.67509,76.7442,Private room,1350,"Budget (<₹1,500)",1,58,2.32,2025-12-03,42.96,2,Yes,300,17.8
+1497,"Budget private room, AC",57382,Harpreet,Zirakpur & VIP Road,VIP Road,30.6562,76.8057,Private room,1750,"Mid (₹1,500-2,999)",7,24,1.03,2025-10-23,13.71,1,No,19,94.8
+1498,Cozy 2BHK with balcony,97242,Harpreet,Kharar & Sunny Enclave,Sunny Enclave,30.74769,76.65608,Entire home/apt,1850,"Mid (₹1,500-2,999)",2,37,0.96,2026-02-28,20.0,2,No,146,60.0
+1499,Private room in Sector 79,70400,Aman,Mohali Sectors,Sector 79,30.68292,76.72353,Private room,900,"Budget (<₹1,500)",3,80,2.58,2026-02-28,88.89,4,Yes,2,99.5
+1500,Clean room for travellers,20698,Tanvi,Mohali Phases,Phase 10,30.69893,76.72783,Private room,1000,"Budget (<₹1,500)",3,41,1.33,2026-07-06,41.0,1,No,360,1.4
+1501,Modern 1BHK near Zirakpur,36182,Harpreet,Zirakpur & VIP Road,Zirakpur,30.64134,76.81922,Entire home/apt,1750,"Mid (₹1,500-2,999)",1,63,1.43,2026-08-05,36.0,2,Yes,72,80.3
+1502,Quiet independent floor,84485,Karan,Mohali Phases,Phase 9,30.6895,76.73605,Entire home/apt,3350,"Premium (₹3,000-5,999)",1,50,1.06,2026-06-06,14.93,6,Yes,14,96.2
+1503,Quiet independent floor,90380,Aman,Mohali Phases,Phase 11,30.6858,76.7225,Entire home/apt,1300,"Budget (<₹1,500)",2,27,0.66,2026-09-09,20.77,3,No,156,57.3
+1504,Comfy room with attached bath,49501,Simran,Zirakpur & VIP Road,Zirakpur,30.63957,76.81916,Private room,1200,"Budget (<₹1,500)",1,39,0.82,2026-05-03,32.5,2,No,92,74.8
+1505,Clean room for travellers,94487,Rohit,Mohali Sectors,Sector 79,30.67848,76.71463,Private room,1050,"Budget (<₹1,500)",2,206,7.04,2026-01-07,196.19,3,Yes,281,23.0
+1506,Peaceful room near Sunny Enclave,54348,Jasleen,Kharar & Sunny Enclave,Sunny Enclave,30.74208,76.66097,Private room,1000,"Budget (<₹1,500)",1,12,0.37,2025-09-20,12.0,4,No,349,4.4
+1507,Peaceful room near Sector 82 (JLPL),68485,Karan,Mohali Sectors,Sector 82 (JLPL),30.65964,76.71868,Private room,2350,"Mid (₹1,500-2,999)",30,140,3.16,2026-09-05,59.57,2,Yes,84,77.0
+1508,Private room in Aerocity,66586,Neha,Airport Road & Aerocity,Aerocity,30.66918,76.78683,Private room,2150,"Mid (₹1,500-2,999)",2,182,7.92,2025-07-21,84.65,1,No,360,1.4
+1509,Fully furnished studio in Phase 10,99648,Jasleen,Mohali Phases,Phase 10,30.70478,76.72803,Entire home/apt,2050,"Mid (₹1,500-2,999)",3,160,4.04,2026-09-11,78.05,2,Yes,264,27.7
+1510,"Premium apartment, Phase 9",60328,Jasleen,Mohali Phases,Phase 9,30.69076,76.73621,Entire home/apt,2850,"Mid (₹1,500-2,999)",30,49,1.14,2025-09-14,17.19,2,Yes,362,0.8
+1511,Spacious 3BHK family stay,73362,Harpreet,Mohali Phases,Phase 11,30.69014,76.72678,Entire home/apt,2750,"Mid (₹1,500-2,999)",1,25,1.96,2025-10-17,9.09,3,Yes,269,26.3
+1512,Private room in Phase 7,52004,Ritu,Mohali Phases,Phase 7,30.70816,76.72144,Private room,950,"Budget (<₹1,500)",3,0,0.0,No reviews yet,0.0,3,No,118,67.7
+1513,"Premium apartment, Zirakpur",13122,Harpreet,Zirakpur & VIP Road,Zirakpur,30.64093,76.81791,Entire home/apt,1950,"Mid (₹1,500-2,999)",5,9,0.5,2026-02-10,4.62,3,No,253,30.7
+1514,Modern 1BHK near Phase 10,33502,Harpreet,Mohali Phases,Phase 10,30.69917,76.73897,Entire home/apt,3150,"Premium (₹3,000-5,999)",30,64,2.63,2025-07-30,20.32,2,Yes,221,39.5
+1515,Cozy 2BHK with balcony,21530,Pooja,Mohali Sectors,Sector 82 (JLPL),30.65672,76.72639,Entire home/apt,3200,"Premium (₹3,000-5,999)",7,170,5.05,2026-02-21,53.12,3,Yes,328,10.1
+1516,Modern 1BHK near Kharar,12052,Manpreet,Kharar & Sunny Enclave,Kharar,30.74999,76.64808,Entire home/apt,2950,"Mid (₹1,500-2,999)",7,41,3.16,2026-08-03,13.9,4,Yes,361,1.1
+1517,Modern 1BHK near Kharar,95838,Tanvi,Kharar & Sunny Enclave,Kharar,30.7485,76.64499,Entire home/apt,3900,"Premium (₹3,000-5,999)",7,247,8.41,2026-05-15,63.33,3,Yes,169,53.7
+1518,"Budget private room, AC",41217,Ishaan,Mohali Sectors,Sector 70,30.70472,76.69589,Private room,1950,"Mid (₹1,500-2,999)",5,75,2.46,2025-07-15,38.46,2,Yes,196,46.3
+1519,Quiet independent floor,15247,Rohit,Mohali Sectors,Sector 70,30.69746,76.70835,Entire home/apt,2050,"Mid (₹1,500-2,999)",3,121,9.45,2025-11-06,59.02,1,No,119,67.4
+1520,Comfy room with attached bath,37779,Rajveer,Zirakpur & VIP Road,Dhakoli,30.61652,76.83496,Private room,600,"Budget (<₹1,500)",2,74,2.83,2025-09-16,123.33,3,Yes,270,26.0
+1521,Private room in Airport Road,47633,Anita,Airport Road & Aerocity,Airport Road,30.66967,76.77074,Private room,2400,"Mid (₹1,500-2,999)",1,81,2.48,2025-09-13,33.75,2,Yes,47,87.1
+1522,Fully furnished studio in Kharar,31948,Jasleen,Kharar & Sunny Enclave,Kharar,30.74577,76.64807,Entire home/apt,2100,"Mid (₹1,500-2,999)",2,15,0.42,2025-07-17,7.14,2,No,194,46.8
+1523,"Premium apartment, Zirakpur",38411,Arjun,Zirakpur & VIP Road,Zirakpur,30.64027,76.83048,Entire home/apt,1900,"Mid (₹1,500-2,999)",2,55,1.61,2026-06-11,28.95,2,Yes,9,97.5
+1524,Modern 1BHK near Kharar,11990,Pooja,Kharar & Sunny Enclave,Kharar,30.74516,76.64424,Entire home/apt,2650,"Mid (₹1,500-2,999)",1,0,0.0,No reviews yet,0.0,4,No,299,18.1
+1525,Spacious 3BHK family stay,80445,Karan,Mohali Phases,Phase 8,30.70545,76.71891,Entire home/apt,4350,"Premium (₹3,000-5,999)",1,96,2.69,2026-04-18,22.07,4,Yes,235,35.6
+1526,Quiet independent floor,39687,Rohit,Mohali Sectors,Sector 82 (JLPL),30.66716,76.72143,Entire home/apt,3400,"Premium (₹3,000-5,999)",2,51,1.63,2026-11-09,15.0,2,Yes,116,68.2
+1527,Fully furnished studio in Phase 5,80053,Anita,Mohali Phases,Phase 5,30.72435,76.70824,Entire home/apt,2250,"Mid (₹1,500-2,999)",5,80,3.65,2025-08-01,35.56,3,Yes,281,23.0
+1528,Private room in Aerocity,80550,Pooja,Airport Road & Aerocity,Aerocity,30.66637,76.78471,Private room,2350,"Mid (₹1,500-2,999)",2,0,0.0,No reviews yet,0.0,5,No,334,8.5
+1529,Clean room for travellers,56189,Vikram,Zirakpur & VIP Road,VIP Road,30.65896,76.81215,Private room,2000,"Mid (₹1,500-2,999)",2,111,2.39,2026-04-19,55.5,5,Yes,225,38.4
+1530,Shared room for students,46767,Rohit,Mohali Sectors,Sector 71,30.69334,76.69619,Shared room,450,"Budget (<₹1,500)",1,15,0.7,2026-09-19,33.33,4,No,270,26.0
+1531,Comfy room with attached bath,75011,Arjun,Mohali Sectors,Sector 70,30.69495,76.70716,Private room,1250,"Budget (<₹1,500)",1,81,2.57,2025-10-11,64.8,1,No,331,9.3
+1532,Modern 1BHK near Phase 3B2,28212,Manpreet,Mohali Phases,Phase 3B2,30.70929,76.72052,Entire home/apt,2500,"Mid (₹1,500-2,999)",5,0,0.0,No reviews yet,0.0,3,No,136,62.7
+1533,"Premium apartment, VIP Road",75428,Jasleen,Zirakpur & VIP Road,VIP Road,30.6604,76.80623,Entire home/apt,2850,"Mid (₹1,500-2,999)",2,0,0.0,No reviews yet,0.0,3,No,46,87.4
+1534,Spacious 3BHK family stay,69835,Kavita,Mohali Phases,Phase 5,30.71914,76.7096,Entire home/apt,1800,"Mid (₹1,500-2,999)",30,89,2.52,2026-08-17,49.44,3,Yes,3,99.2
+1535,Spacious 3BHK family stay,94423,Gurpreet,Mohali Phases,Phase 3B2,30.71368,76.71684,Entire home/apt,5050,"Premium (₹3,000-5,999)",1,26,1.48,2025-11-26,5.15,2,Yes,134,63.3
+1536,Fully furnished studio in Phase 9,98445,Karan,Mohali Phases,Phase 9,30.69064,76.74665,Entire home/apt,3300,"Premium (₹3,000-5,999)",2,103,2.69,2026-07-21,31.21,1,No,239,34.5
+1537,Cozy 2BHK with balcony,53798,Tanvi,Mohali Phases,Phase 5,30.72058,76.7142,Entire home/apt,4000,"Premium (₹3,000-5,999)",3,114,2.84,2026-07-04,28.5,2,Yes,133,63.6
+1538,Spacious 3BHK family stay,81541,Simran,Mohali Sectors,Sector 70,30.69754,76.70566,Entire home/apt,2600,"Mid (₹1,500-2,999)",2,79,1.76,2026-03-03,30.38,2,Yes,107,70.7
+1539,Private room in Sector 71,38860,Aman,Mohali Sectors,Sector 71,30.69307,76.69994,Private room,1300,"Budget (<₹1,500)",5,75,2.49,2026-02-21,57.69,2,Yes,208,43.0
+1540,Quiet independent floor,15846,Neha,Mohali Phases,Phase 11,30.69269,76.72219,Entire home/apt,1700,"Mid (₹1,500-2,999)",5,21,0.62,2026-02-26,12.35,2,No,255,30.1
+1541,Clean room for travellers,85576,Navdeep,Mohali Phases,Phase 3B2,30.70787,76.71408,Private room,1450,"Budget (<₹1,500)",1,157,5.48,2025-08-10,108.28,2,Yes,209,42.7
+1542,Clean room for travellers,86479,Rajveer,Mohali Phases,Phase 7,30.71915,76.7236,Private room,1450,"Budget (<₹1,500)",1,0,0.0,No reviews yet,0.0,1,No,254,30.4
+1543,Fully furnished studio in Sector 67,21530,Pooja,Mohali Sectors,Sector 67,30.67163,76.74269,Entire home/apt,5000,"Premium (₹3,000-5,999)",30,72,2.04,2026-03-10,14.4,3,Yes,111,69.6
+1544,Cozy 2BHK with balcony,69835,Kavita,Mohali Phases,Phase 5,30.72332,76.70824,Entire home/apt,2250,"Mid (₹1,500-2,999)",5,0,0.0,No reviews yet,0.0,3,No,109,70.1
+1545,Quiet independent floor,37895,Kavita,Airport Road & Aerocity,Airport Road,30.66472,76.76683,Entire home/apt,4200,"Premium (₹3,000-5,999)",2,12,0.43,2026-10-05,2.86,3,No,241,34.0
+1546,Private room in Phase 8,22620,Aman,Mohali Phases,Phase 8,30.69923,76.71796,Private room,2250,"Mid (₹1,500-2,999)",3,75,5.93,2025-12-29,33.33,2,Yes,58,84.1
+1547,Comfy room with attached bath,52258,Tanvi,Mohali Phases,Phase 11,30.68767,76.71292,Private room,900,"Budget (<₹1,500)",7,146,3.27,2025-08-16,162.22,3,Yes,346,5.2
+1548,Fully furnished studio in Sector 67,38542,Harpreet,Mohali Sectors,Sector 67,30.6778,76.74083,Entire home/apt,2250,"Mid (₹1,500-2,999)",1,51,2.16,2026-04-30,22.67,3,Yes,271,25.8
+1549,Peaceful room near Sector 67,80822,Harpreet,Mohali Sectors,Sector 67,30.67402,76.74469,Private room,1350,"Budget (<₹1,500)",1,26,1.64,2025-12-16,19.26,2,Yes,61,83.3
+1550,Comfy room with attached bath,86106,Neha,Mohali Phases,Phase 3B2,30.70265,76.71458,Private room,1700,"Mid (₹1,500-2,999)",3,116,9.59,2025-09-27,68.24,3,Yes,209,42.7
+1551,Quiet independent floor,47633,Anita,Mohali Phases,Phase 7,30.7108,76.72548,Entire home/apt,2500,"Mid (₹1,500-2,999)",2,29,1.12,2025-07-19,11.6,2,Yes,154,57.8
+1552,Modern 1BHK near Zirakpur,42963,Gurpreet,Zirakpur & VIP Road,Zirakpur,30.64504,76.81321,Entire home/apt,3400,"Premium (₹3,000-5,999)",2,64,1.34,2025-11-04,18.82,4,Yes,53,85.5
+1553,Spacious 3BHK family stay,55093,Anita,Mohali Phases,Phase 3B2,30.71116,76.71834,Entire home/apt,2300,"Mid (₹1,500-2,999)",2,51,1.93,2026-05-28,22.17,3,Yes,205,43.8
+1554,Comfy room with attached bath,52258,Tanvi,Mohali Sectors,Sector 71,30.69278,76.69978,Private room,850,"Budget (<₹1,500)",3,144,5.65,2025-07-10,169.41,3,Yes,149,59.2
+1555,Fully furnished studio in Sector 71,51301,Simran,Mohali Sectors,Sector 71,30.69447,76.70316,Entire home/apt,1400,"Budget (<₹1,500)",3,29,0.93,2025-07-13,20.71,3,No,281,23.0
+1556,Fully furnished studio in Phase 11,42562,Harpreet,Mohali Phases,Phase 11,30.69168,76.72638,Entire home/apt,1400,"Budget (<₹1,500)",1,72,3.29,2026-05-16,51.43,3,Yes,304,16.7
+1557,Private room in Sector 70,69787,Rohit,Mohali Sectors,Sector 70,30.6961,76.70342,Private room,1100,"Budget (<₹1,500)",2,84,5.17,2026-05-16,76.36,5,Yes,286,21.6
+1558,Fully furnished studio in Kharar,80818,Tanvi,Kharar & Sunny Enclave,Kharar,30.74654,76.64868,Entire home/apt,1200,"Budget (<₹1,500)",3,44,1.58,2026-07-21,36.67,4,Yes,298,18.4
+1559,Peaceful room near Landran,99070,Pooja,Kharar & Sunny Enclave,Landran,30.68117,76.66539,Private room,950,"Budget (<₹1,500)",30,80,3.7,2026-08-13,84.21,1,No,16,95.6
+1560,Modern 1BHK near Phase 9,33036,Navdeep,Mohali Phases,Phase 9,30.69291,76.74338,Entire home/apt,3250,"Premium (₹3,000-5,999)",1,29,0.83,2026-05-29,8.92,3,No,138,62.2
+1561,Dorm bed in Phase 11,25027,Rohit,Mohali Phases,Phase 11,30.69447,76.72217,Shared room,700,"Budget (<₹1,500)",2,0,0.0,No reviews yet,0.0,2,No,250,31.5
+1562,Quiet independent floor,46826,Neha,Mohali Phases,Phase 9,30.68867,76.73642,Entire home/apt,1750,"Mid (₹1,500-2,999)",2,110,5.49,2026-07-13,62.86,1,No,335,8.2
+1563,Spacious 3BHK family stay,19696,Navdeep,Mohali Sectors,Sector 71,30.69493,76.69967,Entire home/apt,1600,"Mid (₹1,500-2,999)",1,37,1.78,2025-11-28,23.12,3,Yes,99,72.9
+1564,Spacious 3BHK family stay,51402,Harpreet,Airport Road & Aerocity,Airport Road,30.66434,76.77132,Entire home/apt,2800,"Mid (₹1,500-2,999)",1,140,3.04,2025-07-22,50.0,3,Yes,251,31.2
+1565,Fully furnished studio in Phase 8,50232,Manpreet,Mohali Phases,Phase 8,30.70844,76.71773,Entire home/apt,3450,"Premium (₹3,000-5,999)",3,41,1.25,2026-06-12,11.88,2,Yes,361,1.1
+1566,Cozy 2BHK with balcony,25027,Rohit,Mohali Phases,Phase 11,30.6955,76.72344,Entire home/apt,2050,"Mid (₹1,500-2,999)",3,104,2.81,2026-06-05,50.73,2,Yes,93,74.5
+1567,Clean room for travellers,96269,Vikram,Zirakpur & VIP Road,VIP Road,30.65692,76.80684,Private room,800,"Budget (<₹1,500)",1,71,2.35,2025-09-08,88.75,2,Yes,257,29.6
+1568,Fully furnished studio in Phase 3B2,81610,Pooja,Mohali Phases,Phase 3B2,30.71614,76.71658,Entire home/apt,2050,"Mid (₹1,500-2,999)",5,42,0.99,2026-10-25,20.49,2,No,256,29.9
+1569,"Premium apartment, Sector 70",71012,Manpreet,Mohali Sectors,Sector 70,30.6975,76.70339,Entire home/apt,8650,"Luxury (₹6,000+)",2,0,0.0,No reviews yet,0.0,1,No,250,31.5
+1570,Quiet independent floor,93259,Rajveer,Airport Road & Aerocity,IT City,30.65302,76.74392,Entire home/apt,3900,"Premium (₹3,000-5,999)",2,0,0.0,No reviews yet,0.0,2,No,13,96.4
+1571,Peaceful room near Phase 7,78173,Anita,Mohali Phases,Phase 7,30.71157,76.72972,Private room,1550,"Mid (₹1,500-2,999)",2,40,1.6,2025-08-03,25.81,3,Yes,258,29.3
+1572,Clean room for travellers,72708,Jasleen,Mohali Phases,Phase 3B2,30.71079,76.71936,Private room,1150,"Budget (<₹1,500)",7,0,0.0,No reviews yet,0.0,2,No,240,34.2
+1573,Clean room for travellers,34027,Rohit,Mohali Phases,Phase 7,30.71923,76.72948,Private room,950,"Budget (<₹1,500)",1,46,0.99,2026-05-26,48.42,2,No,6,98.4
+1574,Cozy 2BHK with balcony,42562,Harpreet,Zirakpur & VIP Road,Zirakpur,30.63869,76.81342,Entire home/apt,1600,"Mid (₹1,500-2,999)",1,151,5.76,2026-09-08,94.38,3,Yes,309,15.3
+1575,Spacious 3BHK family stay,53406,Neha,Mohali Phases,Phase 3B2,30.71425,76.71661,Entire home/apt,4100,"Premium (₹3,000-5,999)",1,0,0.0,No reviews yet,0.0,5,No,203,44.4
+1576,Fully furnished studio in Phase 8,67307,Rohit,Mohali Phases,Phase 8,30.70981,76.71864,Entire home/apt,3600,"Premium (₹3,000-5,999)",2,89,4.93,2025-11-20,24.72,1,No,185,49.3
+1577,Cozy 2BHK with balcony,82778,Tanvi,Mohali Phases,Phase 3B2,30.70969,76.72092,Entire home/apt,3100,"Premium (₹3,000-5,999)",2,66,4.68,2026-04-26,21.29,1,No,131,64.1
+1578,Quiet independent floor,70155,Kavita,Mohali Phases,Phase 5,30.71856,76.72021,Entire home/apt,3250,"Premium (₹3,000-5,999)",3,56,1.36,2025-12-16,17.23,5,Yes,144,60.5
+1579,Peaceful room near Aerocity,56189,Vikram,Airport Road & Aerocity,Aerocity,30.66926,76.78606,Private room,2150,"Mid (₹1,500-2,999)",3,0,0.0,No reviews yet,0.0,5,No,298,18.4
+1580,Shared room for students,94487,Rohit,Mohali Phases,Phase 9,30.69549,76.73441,Shared room,550,"Budget (<₹1,500)",2,54,1.26,2026-04-11,98.18,3,Yes,34,90.7
+1581,Comfy room with attached bath,97361,Simran,Mohali Sectors,Sector 82 (JLPL),30.66151,76.72389,Private room,2150,"Mid (₹1,500-2,999)",2,23,0.52,2025-08-02,10.7,1,No,7,98.1
+1582,Spacious 3BHK family stay,50232,Manpreet,Mohali Sectors,Sector 82 (JLPL),30.66398,76.72262,Entire home/apt,4500,"Premium (₹3,000-5,999)",1,91,7.53,2025-09-26,20.22,2,Yes,259,29.0
+1583,Modern 1BHK near Landran,13745,Karan,Kharar & Sunny Enclave,Landran,30.69177,76.66325,Entire home/apt,2100,"Mid (₹1,500-2,999)",5,109,4.2,2025-08-29,51.9,1,No,6,98.4
+1584,"Premium apartment, Phase 3B2",74944,Ritu,Mohali Phases,Phase 3B2,30.70246,76.71824,Entire home/apt,3100,"Premium (₹3,000-5,999)",2,0,0.0,No reviews yet,0.0,1,No,16,95.6
+1585,Fully furnished studio in Landran,24959,Rajveer,Kharar & Sunny Enclave,Landran,30.68023,76.66645,Entire home/apt,2950,"Mid (₹1,500-2,999)",2,19,0.5,2026-08-25,6.44,3,No,253,30.7
+1586,Quiet independent floor,90170,Pooja,Airport Road & Aerocity,Aerocity,30.66934,76.78385,Entire home/apt,3800,"Premium (₹3,000-5,999)",30,21,0.56,2026-02-08,5.53,2,No,67,81.6
+1587,Comfy room with attached bath,78779,Rajveer,Mohali Phases,Phase 7,30.71168,76.72841,Private room,2050,"Mid (₹1,500-2,999)",7,34,1.21,2026-09-01,16.59,2,Yes,3,99.2
+1588,Quiet independent floor,62568,Jasleen,Kharar & Sunny Enclave,Sunny Enclave,30.74061,76.6706,Entire home/apt,1500,"Mid (₹1,500-2,999)",30,15,0.36,2025-09-01,10.0,2,No,85,76.7
+1589,Cozy 2BHK with balcony,34908,Jasleen,Kharar & Sunny Enclave,Landran,30.68997,76.6703,Entire home/apt,2750,"Mid (₹1,500-2,999)",5,24,0.85,2026-07-09,8.73,2,No,65,82.2
+1590,"Budget private room, AC",73023,Gurpreet,Mohali Phases,Phase 9,30.69235,76.73123,Private room,550,"Budget (<₹1,500)",1,0,0.0,No reviews yet,0.0,1,No,219,40.0
+1591,Comfy room with attached bath,47422,Harpreet,Zirakpur & VIP Road,Zirakpur,30.63611,76.81736,Private room,1000,"Budget (<₹1,500)",2,244,10.17,2026-07-22,244.0,4,Yes,345,5.5
+1592,Clean room for travellers,91233,Anita,Mohali Sectors,Sector 70,30.70138,76.70737,Private room,2550,"Mid (₹1,500-2,999)",1,104,2.94,2025-08-05,40.78,4,Yes,301,17.5
+1593,Fully furnished studio in Aerocity,61186,Neha,Airport Road & Aerocity,Aerocity,30.66943,76.78122,Entire home/apt,4550,"Premium (₹3,000-5,999)",1,0,0.0,No reviews yet,0.0,2,No,103,71.8
+1594,Spacious 3BHK family stay,25766,Neha,Zirakpur & VIP Road,Dhakoli,30.61634,76.8327,Entire home/apt,1950,"Mid (₹1,500-2,999)",3,144,9.39,2026-01-23,73.85,6,Yes,190,47.9
+1595,Comfy room with attached bath,96688,Jasleen,Mohali Sectors,Sector 66,30.67637,76.7603,Private room,950,"Budget (<₹1,500)",2,134,6.58,2025-09-10,141.05,2,Yes,245,32.9
+1596,Comfy room with attached bath,36182,Harpreet,Kharar & Sunny Enclave,Kharar,30.74603,76.64259,Private room,1250,"Budget (<₹1,500)",30,166,11.28,2025-07-25,132.8,2,Yes,273,25.2
+1597,Quiet independent floor,33928,Jasleen,Mohali Phases,Phase 11,30.68436,76.72166,Entire home/apt,2300,"Mid (₹1,500-2,999)",1,51,1.9,2025-11-07,22.17,1,No,244,33.2
+1598,Clean room for travellers,37779,Rajveer,Kharar & Sunny Enclave,Kharar,30.73854,76.6464,Private room,600,"Budget (<₹1,500)",1,61,3.16,2026-06-08,101.67,3,Yes,256,29.9
+1599,"Premium apartment, Aerocity",37535,Kavita,Airport Road & Aerocity,Aerocity,30.6746,76.79324,Entire home/apt,2100,"Mid (₹1,500-2,999)",1,59,1.64,2026-05-04,28.1,3,Yes,23,93.7
