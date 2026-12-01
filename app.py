@@ -205,7 +205,7 @@ with n2:
 # --------------------------------------------------------------------------
 if show_map and HAS_LATLON:
     st.subheader("Listings map")
-    fig_map = px.scatter_mapbox(
+    fig_map = px.scatter_map(
         fdf,
         lat="latitude",
         lon="longitude",
@@ -224,7 +224,7 @@ if show_map and HAS_LATLON:
         height=550,
     )
     fig_map.update_layout(
-        mapbox_style="carto-positron", margin=dict(l=0, r=0, t=0, b=0)
+        map_style="carto-positron", margin=dict(l=0, r=0, t=0, b=0)
     )
     st.plotly_chart(fig_map, use_container_width=True)
 
