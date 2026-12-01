@@ -224,7 +224,7 @@ if show_map and HAS_LATLON:
         height=550,
     )
     fig_map.update_layout(
-        map_style="carto-positron", margin=dict(l=0, r=0, t=0, b=0)
+        map_style="open-street-map", map_center=dict(lat=30.7046, lon=76.7179), margin=dict(l=0, r=0, t=0, b=0), 
     )
     st.plotly_chart(fig_map, use_container_width=True)
 
